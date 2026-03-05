@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | Stackly Luxury Furniture</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --luxury-bg: #0a0a0a;
+            --luxury-accent: #d97736;
+            --luxury-white: #ffffff;
+            --luxury-muted: rgba(255, 255, 255, 0.7);
+            --glass-bg: rgba(15, 15, 15, 0.6);
+            --glass-border: rgba(255, 255, 255, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--luxury-bg);
+            background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('assets/luxury-modern-living-room-with-rustic-elegance-generated-by-ai.webp');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: var(--luxury-white);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        .error-wrapper {
+            position: relative;
+            max-width: 700px;
+            width: 100%;
+            text-align: center;
+            z-index: 10;
+        }
+
+        /* Glassmorphism Card */
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border: 1px solid var(--glass-border);
+            border-radius: 40px;
+            padding: 80px 40px;
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.8);
+            animation: cardFadeUp 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+        }
+
+        @keyframes cardFadeUp {
+            from { opacity: 0; transform: translateY(40px) scale(0.95); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        .error-code {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(80px, 12vw, 150px);
+            line-height: 1;
+            color: var(--luxury-accent);
+            margin-bottom: 30px;
+            text-shadow: 0 10px 30px rgba(217, 119, 54, 0.3);
+            display: block;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(28px, 5vw, 48px);
+            margin-bottom: 25px;
+            line-height: 1.2;
+            letter-spacing: -0.5px;
+        }
+
+        p {
+            color: var(--luxury-muted);
+            font-size: clamp(16px, 2vw, 18px);
+            line-height: 1.8;
+            margin-bottom: 50px;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn-home {
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            background-color: var(--luxury-accent);
+            color: white;
+            text-decoration: none;
+            padding: 22px 50px;
+            border-radius: 100px;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid var(--luxury-accent);
+            box-shadow: 0 15px 35px rgba(217, 119, 54, 0.3);
+        }
+
+        .btn-home:hover {
+            background-color: transparent;
+            color: var(--luxury-accent);
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .btn-home i {
+            transition: transform 0.4s ease;
+        }
+
+        .btn-home:hover i {
+            transform: translateX(-5px);
+        }
+
+        /* Abstract Glow */
+        .glow {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 150%;
+            height: 150%;
+            background: radial-gradient(circle, rgba(217, 119, 54, 0.1) 0%, transparent 60%);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        /* Mobile specific adjustments */
+        @media (max-width: 600px) {
+            .glass-card {
+                padding: 60px 25px;
+                border-radius: 30px;
+            }
+            
+            h1 { margin-bottom: 20px; }
+            p { margin-bottom: 40px; }
+            
+            .btn-home {
+                width: 100%;
+                justify-content: center;
+                padding: 18px 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="glow"></div>
+
+    <div class="error-wrapper">
+        <div class="glass-card">
+            <span class="error-code">404</span>
+            <h1>Lost in Design.</h1>
+            <p>
+                The piece you're looking for isn't in our current collection. It might have been relocated or is yet to be crafted.
+            </p>
+            <a href="index.html" class="btn-home">
+                <i class="fa-solid fa-arrow-left"></i>
+                Back to Sanctuary
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,1641 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:,">
+    <title>Stackly | Modern Furniture</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Page Loader -->
+    <div id="page-loader">
+        <div class="word" id="loader-word">STACKLY...</div>
+        <div class="overlay"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-inner">
+                <div class="logo"><a href="index.html"><img src="assets/logo.webp" alt="Stackly"
+                            style="height: 60px; width: auto;"></a></div>
+                <nav class="nav-links" id="nav-menu">
+                    <button class="mobile-close-btn" id="mobile-close"><i class="fa-solid fa-xmark"></i></button>
+                    <div class="nav-dropdown">
+                        <a href="javascript:void(0)" class="dropdown-toggle">Home <i class="fa-solid fa-chevron-down"
+                                style="font-size: 10px; margin-left: 5px;"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="index.html">HOME 1</a>
+                            <a href="home2.html">HOME 2</a>
+                        </div>
+                    </div>
+                    <a href="service.html">service</a>
+                    <a href="aboutus.html">aboutus</a>
+                    <a href="Blog.html">blog</a>
+                    <a href="Contactus.html">contactus</a>
+                    <a href="Login.html">login</a>
+                    <a href="dashboard.html">dashboard</a>
+                </nav>
+                <div class="header-icons">
+                    <button class="icon-btn" onclick="window.location.href='index-404.html'"><i
+                            class="fa-solid fa-magnifying-glass"></i></button>
+                    <button class="icon-btn" id="cart-open-btn">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="cart-count" id="header-cart-count">0</span>
+                    </button>
+                    <button class="icon-btn mobile-menu-toggle" id="mobile-menu-toggle">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section Slider -->
+    <section class="hero slider-hero">
+        <div class="hero-slider-container">
+            <!-- Slide 1 -->
+            <div class="hero-slide active" data-slide="1">
+                <div class="hero-bg" style="background-image: url('assets/home1 banner.webp');"></div>
+                <div class="container hero-content-wrapper">
+                    <div class="hero-left">
+                        <span class="subheading">YOUR HOUSE</span>
+                        <h1 class="main-heading">Revitalize Your Living Space</h1>
+                        <p class="description">
+                            Discover our curated collection of premium furniture designed to bring comfort and elegance
+                            to your
+                            home. Every piece is crafted with meticulous attention to detail and high-quality materials.
+                        </p>
+                        <div class="cta-buttons">
+                            <a href="./index404.html" class="btn-luxury">
+                                <span>Explore More</span> <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="hero-slide" data-slide="2">
+                <div class="hero-bg"
+                    style="background-image: url('assets/interior-design-neoclassical-style-with-furnishings-decor.webp');">
+                </div>
+                <div class="container hero-content-wrapper">
+                    <div class="hero-left">
+                        <span class="subheading">NEOCLASSICAL STYLE</span>
+                        <h1 class="main-heading">Timeless Heritage</h1>
+                        <p class="description">
+                            Experience the grandeur of artisanal craftsmanship. Our neoclassical collection blends
+                            traditional elegance with modern comfort for a truly regal living experience.
+                        </p>
+                        <div class="cta-buttons">
+                            <a href="./index404.html" class="btn-luxury">
+                                <span>View Collection</span> <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="hero-slide" data-slide="3">
+                <div class="hero-bg"
+                    style="background-image: url('assets/modern-living-room-with-dark-walls-comfortable-furniture.webp');">
+                </div>
+                <div class="container hero-content-wrapper">
+                    <div class="hero-left">
+                        <span class="subheading">MODERN AESTHETIC</span>
+                        <h1 class="main-heading">Bold & Sophisticated</h1>
+                        <p class="description">
+                            Redefine your space with deep tones and ultra-comfortable furniture. Designed for those
+                            who appreciate the intersection of bold design and supreme relaxation.
+                        </p>
+                        <div class="cta-buttons">
+                            <a href="./index404.html" class="btn-luxury">
+                                <span>See Craftsmanship</span> <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Side Interactive Hotspots (Persistent Overlay) -->
+        <div class="container hotspot-persistent-overlay">
+            <div class="hero-right" id="parallax-container">
+                <!-- Hotspot 1 -->
+                <div class="hotspot-group" id="hotspot-1" style="top: 20%; left: 55%;">
+                    <div class="pulse-node"></div>
+                    <div class="connection-line line-1"></div>
+                    <div class="hotspot-card parallax-card" data-speed="2">
+                        <div class="card-icon"><i class="fa-solid fa-leaf"></i></div>
+                        <div class="card-text">
+                            <h3>Best Material</h3>
+                            <p>Wool And Wool Blends</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Hotspot 2 -->
+                <div class="hotspot-group" id="hotspot-2" style="top: 45%; left: 75%;">
+                    <div class="pulse-node"></div>
+                    <div class="connection-line line-2"></div>
+                    <div class="hotspot-card parallax-card" data-speed="1.5">
+                        <div class="card-icon"><i class="fa-solid fa-layer-group"></i></div>
+                        <div class="card-text">
+                            <h3>Finishing</h3>
+                            <p>Polished Finish</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Hotspot 3 -->
+                <div class="hotspot-group" id="hotspot-3" style="top: 75%; left: 65%;">
+                    <div class="pulse-node"></div>
+                    <div class="connection-line line-3"></div>
+                    <div class="hotspot-card parallax-card" data-speed="2.5">
+                        <div class="card-icon"><i class="fa-solid fa-couch"></i></div>
+                        <div class="card-text">
+                            <h3>Modern Design</h3>
+                            <p>Trendy & Comfort</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="hero-slider-controls">
+            <button class="slider-arrow prev"><i class="fa-solid fa-chevron-left"></i></button>
+            <div class="slider-dots">
+                <span class="dot active" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+                <span class="dot" data-index="3"></span>
+            </div>
+            <button class="slider-arrow next"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- Infinite Scrolling Marquee -->
+    <section class="marquee">
+        <div class="marquee-content">
+            <span class="marquee-item">Tailored Furniture For Specific Needs. <i class="fa-solid fa-leaf"></i></span>
+            <span class="marquee-item">Ensure Durability And Longevity. <i class="fa-solid fa-leaf"></i></span>
+            <span class="marquee-item">Diverse Functionality. <i class="fa-solid fa-leaf"></i></span>
+            <!-- Duplicate for seamless scroll -->
+            <span class="marquee-item">Tailored Furniture For Specific Needs. <i class="fa-solid fa-leaf"></i></span>
+            <span class="marquee-item">Ensure Durability And Longevity. <i class="fa-solid fa-leaf"></i></span>
+            <span class="marquee-item">Diverse Functionality. <i class="fa-solid fa-leaf"></i></span>
+        </div>
+    </section>
+
+    <!-- Category Grid Section -->
+    <section class="category-section">
+        <div class="container">
+            <div class="category-header">
+                <div class="header-left">
+                    <span class="subheading">THE SECRET</span>
+                    <h2 class="section-heading massive-title">Art Of Coziness</h2>
+                </div>
+                <div class="header-right">
+                    <a href="index404.html" class="btn-discover">
+                        Discover More
+                        <span class="discover-icon"><i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="bento-grid">
+                <!-- Large Card (Left) -->
+                <div class="grid-card card-large">
+                    <div class="card-img-wrapper">
+                        <img src="assets/pexels-blankspace-2647714.webp" alt="Living Room">
+                    </div>
+                    <div class="card-info">
+                        <h3>Living Room</h3>
+                        <p>(Range from $22.99)</p>
+                    </div>
+                </div>
+
+                <!-- Top Right Card -->
+                <div class="grid-card card-wide">
+                    <div class="card-img-wrapper">
+                        <img src="assets/pexels-artbovich-6480202.webp" alt="Kitchen">
+                    </div>
+                    <div class="card-info">
+                        <h3>Kitchen</h3>
+                        <p>(Range from $22.99)</p>
+                    </div>
+                </div>
+
+                <!-- Bottom Right Left -->
+                <div class="grid-card card-small">
+                    <div class="card-img-wrapper">
+                        <img src="assets/pexels-charlotte-may-5825694.webp" alt="Dining Room">
+                    </div>
+                    <div class="card-info">
+                        <h3>Dining Room</h3>
+                        <p>(Range from $22.99)</p>
+                    </div>
+                </div>
+
+                <!-- Bottom Right Right -->
+                <div class="grid-card card-small">
+                    <div class="card-img-wrapper">
+                        <img src="assets/pexels-moonselenic-3767442.webp" alt="Study Room">
+                    </div>
+                    <div class="card-info">
+                        <h3>Study Room</h3>
+                        <p>(Range from $22.99)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Warehouse Clearance Section -->
+    <section class="sale-section">
+        <div class="container sale-container">
+            <!-- Left Side: Text & Timer -->
+            <div class="sale-left">
+                <img src="assets/bigsale.webp" alt="Big Sale" class="sale-badge-img">
+                <h2 class="sale-heading massive-title">Warehouse <br> Clearance</h2>
+                <p class="sale-description">
+                    Premium comfort meets industrial clearance. Our warehouse is opening its doors for a limited time to
+                    make room for next season's artisanal collections.
+                </p>
+
+                <!-- Countdown Timer -->
+                <div class="countdown-timer sale-timer">
+                    <div class="timer-box circle-timer">
+                        <span class="timer-num">∞</span>
+                        <span class="timer-label">Days</span>
+                    </div>
+                    <div class="timer-box circle-timer">
+                        <span class="timer-num">∞</span>
+                        <span class="timer-label">Hrs</span>
+                    </div>
+                    <div class="timer-box circle-timer">
+                        <span class="timer-num">∞</span>
+                        <span class="timer-label">Mins</span>
+                    </div>
+                    <div class="timer-box circle-timer">
+                        <span class="timer-num">∞</span>
+                        <span class="timer-label">Secs</span>
+                    </div>
+                </div>
+
+                <div class="sale-cta">
+                    <a href="index404.html" class="btn-orange-pill">
+                        Go Shopping
+                        <span class="pill-icon-circle">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Side: Product Image -->
+            <div class="sale-right" id="sale-parallax-container">
+                <img src="assets/Teapoy-Counter-Img.webp" alt="Woven Rattan Furniture" class="sale-image"
+                    id="sale-chair-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Fashion-Forward Product Grid Section -->
+    <section class="product-grid-section">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="subheading">FASHION-FORWARD</span>
+                <h2 class="section-heading massive-title">Ultra-Modern Furniture's</h2>
+            </div>
+
+            <div class="category-tabs">
+                <button class="tab-btn active" data-category="home">
+                    <span class="tab-icon-circle"><i class="fa-solid fa-house"></i></span> Home Decoration
+                </button>
+                <button class="tab-btn" data-category="office">
+                    <span class="tab-icon-circle"><i class="fa-solid fa-briefcase"></i></span> Office Decoration
+                </button>
+                <button class="tab-btn" data-category="indoor">
+                    <span class="tab-icon-circle"><i class="fa-solid fa-couch"></i></span> Indoor Decoration
+                </button>
+            </div>
+
+            <div class="product-grid" id="main-product-grid">
+                <!-- HOME DECORATION (6) -->
+                <div class="product-card" data-category="home">
+                    <div class="card-top">
+                        <span class="on-sale-badge">ON SALE</span>
+                        <div class="product-img-container flip-wrapper">
+                            <!-- Revealed Icons (Behind) -->
+                            <div class="flip-reveal-icons">
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-regular fa-heart"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-solid fa-shuffle"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <button class="hover-icon-btn add-to-cart-grid-btn"><i
+                                        class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+
+                            <!-- Left Half -->
+                            <div class="flip-box flip-left">
+                                <div class="flip-item front">
+                                    <img src="assets/66f2a79ad6f4de59433718a6_banner-chair-new.webp" alt="Armchair">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/66f2a79ad6f4de59433718a6_banner-chair-new.webp" alt="Armchair">
+                                </div>
+                            </div>
+                            <!-- Right Half -->
+                            <div class="flip-box flip-right">
+                                <div class="flip-item front">
+                                    <img src="assets/66f2a79ad6f4de59433718a6_banner-chair-new.webp" alt="Armchair">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/66f2a79ad6f4de59433718a6_banner-chair-new.webp" alt="Armchair">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="product-cat">HOME DECORATION</span>
+                        <h4 class="product-title">Premium Armchair</h4>
+                        <div class="product-price">
+                            <span class="old-price">₹ 75.00</span>
+                            <span class="new-price">₹ 58.50</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="home">
+                    <div class="card-top">
+                        <span class="on-sale-badge">ON SALE</span>
+                        <div class="product-img-container flip-wrapper">
+                            <div class="flip-reveal-icons">
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-regular fa-heart"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-solid fa-shuffle"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <button class="hover-icon-btn add-to-cart-grid-btn"><i
+                                        class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                            <div class="flip-box flip-left">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-blankspace-2647714.webp" alt="Vase">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-blankspace-2647714.webp" alt="Vase">
+                                </div>
+                            </div>
+                            <div class="flip-box flip-right">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-blankspace-2647714.webp" alt="Vase">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-blankspace-2647714.webp" alt="Vase">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="product-cat">HOME DECORATION</span>
+                        <h4 class="product-title">Ceramic Vase</h4>
+                        <div class="product-price">
+                            <span class="old-price">₹ 35.00</span>
+                            <span class="new-price">₹ 22.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="home">
+                    <div class="card-top">
+                        <span class="on-sale-badge">ON SALE</span>
+                        <div class="product-img-container flip-wrapper">
+                            <div class="flip-reveal-icons">
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-regular fa-heart"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-solid fa-shuffle"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <button class="hover-icon-btn add-to-cart-grid-btn"><i
+                                        class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                            <div class="flip-box flip-left">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-aju-bee-325140257-28287252.webp" alt="Wall Art">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-aju-bee-325140257-28287252.webp" alt="Wall Art">
+                                </div>
+                            </div>
+                            <div class="flip-box flip-right">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-aju-bee-325140257-28287252.webp" alt="Wall Art">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-aju-bee-325140257-28287252.webp" alt="Wall Art">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="product-cat">HOME DECORATION</span>
+                        <h4 class="product-title">Abstract Wall Art</h4>
+                        <div class="product-price">
+                            <span class="old-price">₹ 140.00</span>
+                            <span class="new-price">₹ 95.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="home">
+                    <div class="card-top">
+                        <span class="on-sale-badge">ON SALE</span>
+                        <div class="product-img-container flip-wrapper">
+                            <div class="flip-reveal-icons">
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-regular fa-heart"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-solid fa-shuffle"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <button class="hover-icon-btn add-to-cart-grid-btn"><i
+                                        class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                            <div class="flip-box flip-left">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-aju-bee-325140257-28906482.webp" alt="Bowl">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-aju-bee-325140257-28906482.webp" alt="Bowl">
+                                </div>
+                            </div>
+                            <div class="flip-box flip-right">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-aju-bee-325140257-28906482.webp" alt="Bowl">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-aju-bee-325140257-28906482.webp" alt="Bowl">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="product-cat">HOME DECORATION</span>
+                        <h4 class="product-title">Bronze Bowl</h4>
+                        <div class="product-price">
+                            <span class="old-price">₹ 45.00</span>
+                            <span class="new-price">₹ 28.50</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="home">
+                    <div class="card-top">
+                        <span class="on-sale-badge">ON SALE</span>
+                        <div class="product-img-container flip-wrapper">
+                            <div class="flip-reveal-icons">
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-regular fa-heart"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-solid fa-shuffle"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <button class="hover-icon-btn add-to-cart-grid-btn"><i
+                                        class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                            <div class="flip-box flip-left">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-andrew-3275581.webp" alt="Shelf">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-andrew-3275581.webp" alt="Shelf">
+                                </div>
+                            </div>
+                            <div class="flip-box flip-right">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-andrew-3275581.webp" alt="Shelf">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-andrew-3275581.webp" alt="Shelf">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="product-cat">HOME DECORATION</span>
+                        <h4 class="product-title">Geometric Shelf</h4>
+                        <div class="product-price">
+                            <span class="old-price">₹ 210.00</span>
+                            <span class="new-price">₹ 165.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="home">
+                    <div class="card-top">
+                        <span class="on-sale-badge">ON SALE</span>
+                        <div class="product-img-container flip-wrapper">
+                            <div class="flip-reveal-icons">
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-regular fa-heart"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-solid fa-shuffle"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <button class="hover-icon-btn add-to-cart-grid-btn"><i
+                                        class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                            <div class="flip-box flip-left">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-pixelpainter-11673010.webp" alt="Pillow">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-pixelpainter-11673010.webp" alt="Pillow">
+                                </div>
+                            </div>
+                            <div class="flip-box flip-right">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-pixelpainter-11673010.webp" alt="Pillow">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-pixelpainter-11673010.webp" alt="Pillow">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="product-cat">HOME DECORATION</span>
+                        <h4 class="product-title">Velvet Pillow</h4>
+                        <div class="product-price">
+                            <span class="old-price">₹ 25.00</span>
+                            <span class="new-price">₹ 18.00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- OFFICE DECORATION (6) -->
+                <div class="product-card" data-category="office">
+                    <div class="card-top">
+                        <span class="on-sale-badge">ON SALE</span>
+                        <div class="product-img-container flip-wrapper">
+                            <div class="flip-reveal-icons">
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-regular fa-heart"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-solid fa-shuffle"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <button class="hover-icon-btn add-to-cart-grid-btn"><i
+                                        class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                            <div class="flip-box flip-left">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-charlotte-may-5825694.webp" alt="Lamp">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-charlotte-may-5825694.webp" alt="Lamp">
+                                </div>
+                            </div>
+                            <div class="flip-box flip-right">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-charlotte-may-5825694.webp" alt="Lamp">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-charlotte-may-5825694.webp" alt="Lamp">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="product-cat">OFFICE DECORATION</span>
+                        <h4 class="product-title">Task Lamp</h4>
+                        <div class="product-price">
+                            <span class="old-price">₹ 55.00</span>
+                            <span class="new-price">₹ 39.99</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="office">
+                    <div class="card-top">
+                        <span class="on-sale-badge">ON SALE</span>
+                        <div class="product-img-container flip-wrapper">
+                            <div class="flip-reveal-icons">
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-regular fa-heart"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-solid fa-shuffle"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <button class="hover-icon-btn add-to-cart-grid-btn"><i
+                                        class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                            <div class="flip-box flip-left">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-athena-2180883.webp" alt="Organizer">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-athena-2180883.webp" alt="Organizer">
+                                </div>
+                            </div>
+                            <div class="flip-box flip-right">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-athena-2180883.webp" alt="Organizer">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-athena-2180883.webp" alt="Organizer">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="product-cat">OFFICE DECORATION</span>
+                        <h4 class="product-title">Wood Organizer</h4>
+                        <div class="product-price">
+                            <span class="old-price">₹ 42.00</span>
+                            <span class="new-price">₹ 29.50</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="office">
+                    <div class="card-top">
+                        <span class="on-sale-badge">ON SALE</span>
+                        <div class="product-img-container flip-wrapper">
+                            <div class="flip-reveal-icons">
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-regular fa-heart"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-solid fa-shuffle"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <button class="hover-icon-btn add-to-cart-grid-btn"><i
+                                        class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                            <div class="flip-box flip-left">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-hngstrm-3556225.webp" alt="Chair">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-hngstrm-3556225.webp" alt="Chair">
+                                </div>
+                            </div>
+                            <div class="flip-box flip-right">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-hngstrm-3556225.webp" alt="Chair">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-hngstrm-3556225.webp" alt="Chair">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="product-cat">OFFICE DECORATION</span>
+                        <h4 class="product-title">Executive Chair</h4>
+                        <div class="product-price">
+                            <span class="old-price">₹ 350.00</span>
+                            <span class="new-price">₹ 275.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="office">
+                    <div class="card-top">
+                        <span class="on-sale-badge">ON SALE</span>
+                        <div class="product-img-container flip-wrapper">
+                            <div class="flip-reveal-icons">
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-regular fa-heart"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-solid fa-shuffle"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <button class="hover-icon-btn add-to-cart-grid-btn"><i
+                                        class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                            <div class="flip-box flip-left">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-kathekth-3049121.webp" alt="Desk">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-kathekth-3049121.webp" alt="Desk">
+                                </div>
+                            </div>
+                            <div class="flip-box flip-right">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-kathekth-3049121.webp" alt="Desk">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-kathekth-3049121.webp" alt="Desk">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="product-cat">OFFICE DECORATION</span>
+                        <h4 class="product-title">Premium Desk</h4>
+                        <div class="product-price">
+                            <span class="old-price">₹ 620.00</span>
+                            <span class="new-price">₹ 490.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="office">
+                    <div class="card-top">
+                        <span class="on-sale-badge">ON SALE</span>
+                        <div class="product-img-container flip-wrapper">
+                            <div class="flip-reveal-icons">
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-regular fa-heart"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-solid fa-shuffle"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <button class="hover-icon-btn add-to-cart-grid-btn"><i
+                                        class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                            <div class="flip-box flip-left">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-maksgelatin-4352247.webp" alt="Table">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-maksgelatin-4352247.webp" alt="Table">
+                                </div>
+                            </div>
+                            <div class="flip-box flip-right">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-maksgelatin-4352247.webp" alt="Table">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-maksgelatin-4352247.webp" alt="Table">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="product-cat">OFFICE DECORATION</span>
+                        <h4 class="product-title">Boardroom Table</h4>
+                        <div class="product-price">
+                            <span class="old-price">₹ 850.00</span>
+                            <span class="new-price">₹ 699.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="office">
+                    <div class="card-top">
+                        <span class="on-sale-badge">ON SALE</span>
+                        <div class="product-img-container flip-wrapper">
+                            <div class="flip-reveal-icons">
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-regular fa-heart"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-solid fa-shuffle"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <button class="hover-icon-btn add-to-cart-grid-btn"><i
+                                        class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                            <div class="flip-box flip-left">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-pexels-user-2149644934-30909748.webp" alt="Pens">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-pexels-user-2149644934-30909748.webp" alt="Pens">
+                                </div>
+                            </div>
+                            <div class="flip-box flip-right">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-pexels-user-2149644934-30909748.webp" alt="Pens">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-pexels-user-2149644934-30909748.webp" alt="Pens">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="product-cat">OFFICE DECORATION</span>
+                        <h4 class="product-title">Luxury Pens</h4>
+                        <div class="product-price">
+                            <span class="old-price">₹ 35.00</span>
+                            <span class="new-price">₹ 24.99</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- INDOOR DECORATION (6) -->
+                <div class="product-card" data-category="indoor">
+                    <div class="card-top">
+                        <span class="on-sale-badge">ON SALE</span>
+                        <div class="product-img-container flip-wrapper">
+                            <div class="flip-reveal-icons">
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-regular fa-heart"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-solid fa-shuffle"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <button class="hover-icon-btn add-to-cart-grid-btn"><i
+                                        class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                            <div class="flip-box flip-left">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-artbovich-6480202.webp" alt="Table">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-artbovich-6480202.webp" alt="Table">
+                                </div>
+                            </div>
+                            <div class="flip-box flip-right">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-artbovich-6480202.webp" alt="Table">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-artbovich-6480202.webp" alt="Table">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="product-cat">INDOOR DECORATION</span>
+                        <h4 class="product-title">Side Table</h4>
+                        <div class="product-price">
+                            <span class="old-price">₹ 110.00</span>
+                            <span class="new-price">₹ 82.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="indoor">
+                    <div class="card-top">
+                        <span class="on-sale-badge">ON SALE</span>
+                        <div class="product-img-container flip-wrapper">
+                            <div class="flip-reveal-icons">
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-regular fa-heart"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-solid fa-shuffle"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <button class="hover-icon-btn add-to-cart-grid-btn"><i
+                                        class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                            <div class="flip-box flip-left">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-moonselenic-3767442.webp" alt="Plant">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-moonselenic-3767442.webp" alt="Plant">
+                                </div>
+                            </div>
+                            <div class="flip-box flip-right">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-moonselenic-3767442.webp" alt="Plant">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-moonselenic-3767442.webp" alt="Plant">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="product-cat">INDOOR DECORATION</span>
+                        <h4 class="product-title">Fern Plant</h4>
+                        <div class="product-price">
+                            <span class="old-price">₹ 45.00</span>
+                            <span class="new-price">₹ 30.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="indoor">
+                    <div class="card-top">
+                        <span class="on-sale-badge">ON SALE</span>
+                        <div class="product-img-container flip-wrapper">
+                            <div class="flip-reveal-icons">
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-regular fa-heart"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-solid fa-shuffle"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <button class="hover-icon-btn add-to-cart-grid-btn"><i
+                                        class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                            <div class="flip-box flip-left">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-kseniachernaya-11112750.webp" alt="Rug">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-kseniachernaya-11112750.webp" alt="Rug">
+                                </div>
+                            </div>
+                            <div class="flip-box flip-right">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-kseniachernaya-11112750.webp" alt="Rug">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-kseniachernaya-11112750.webp" alt="Rug">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="product-cat">INDOOR DECORATION</span>
+                        <h4 class="product-title">Woolen Rug</h4>
+                        <div class="product-price">
+                            <span class="old-price">₹ 180.00</span>
+                            <span class="new-price">₹ 145.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="indoor">
+                    <div class="card-top">
+                        <span class="on-sale-badge">ON SALE</span>
+                        <div class="product-img-container flip-wrapper">
+                            <div class="flip-reveal-icons">
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-regular fa-heart"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-solid fa-shuffle"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <button class="hover-icon-btn add-to-cart-grid-btn"><i
+                                        class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                            <div class="flip-box flip-left">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-rachel-claire-5865155.webp" alt="Sofa">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-rachel-claire-5865155.webp" alt="Sofa">
+                                </div>
+                            </div>
+                            <div class="flip-box flip-right">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-rachel-claire-5865155.webp" alt="Sofa">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-rachel-claire-5865155.webp" alt="Sofa">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="product-cat">INDOOR DECORATION</span>
+                        <h4 class="product-title">Luxury Sofa</h4>
+                        <div class="product-price">
+                            <span class="old-price">₹ 1200.00</span>
+                            <span class="new-price">₹ 950.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="indoor">
+                    <div class="card-top">
+                        <span class="on-sale-badge">ON SALE</span>
+                        <div class="product-img-container flip-wrapper">
+                            <div class="flip-reveal-icons">
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-regular fa-heart"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-solid fa-shuffle"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <button class="hover-icon-btn add-to-cart-grid-btn"><i
+                                        class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                            <div class="flip-box flip-left">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-sandro-tavares-260503371-14391927.webp" alt="Shelf">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-sandro-tavares-260503371-14391927.webp" alt="Shelf">
+                                </div>
+                            </div>
+                            <div class="flip-box flip-right">
+                                <div class="flip-item front">
+                                    <img src="assets/pexels-sandro-tavares-260503371-14391927.webp" alt="Shelf">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/pexels-sandro-tavares-260503371-14391927.webp" alt="Shelf">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="product-cat">INDOOR DECORATION</span>
+                        <h4 class="product-title">Compact Shelf</h4>
+                        <div class="product-price">
+                            <span class="old-price">₹ 75.00</span>
+                            <span class="new-price">₹ 52.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="indoor">
+                    <div class="card-top">
+                        <span class="on-sale-badge">ON SALE</span>
+                        <div class="product-img-container flip-wrapper">
+                            <div class="flip-reveal-icons">
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-regular fa-heart"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i class="fa-solid fa-shuffle"></i></a>
+                                <a href="index404.html" class="hover-icon-btn"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <button class="hover-icon-btn add-to-cart-grid-btn"><i
+                                        class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                            <div class="flip-box flip-left">
+                                <div class="flip-item front">
+                                    <img src="assets/Teapoy-Counter-Img.webp" alt="Stool">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/Teapoy-Counter-Img.webp" alt="Stool">
+                                </div>
+                            </div>
+                            <div class="flip-box flip-right">
+                                <div class="flip-item front">
+                                    <img src="assets/Teapoy-Counter-Img.webp" alt="Stool">
+                                    <div class="circle-node"></div>
+                                </div>
+                                <div class="flip-item back">
+                                    <img src="assets/Teapoy-Counter-Img.webp" alt="Stool">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="product-cat">INDOOR DECORATION</span>
+                        <h4 class="product-title">Woven Stool</h4>
+                        <div class="product-price">
+                            <span class="old-price">₹ 65.00</span>
+                            <span class="new-price">₹ 45.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail-section">
+        <div class="container detail-container">
+            <div class="detail-left">
+                <div class="main-product-preview">
+                    <img src="assets/66f2a79ad6f4de59433718a6_banner-chair-new.webp" alt="Premium Armchair"
+                        id="detail-main-img">
+                </div>
+            </div>
+            <div class="detail-right">
+                <h2 class="detail-title">Premium Woven Armchair</h2>
+                <div class="detail-meta">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                        <span>(4.5 Customer Review)</span>
+                    </div>
+                    <p class="stock-warning">Availability: <span>Hurry, Only left 10 items in stock</span></p>
+                </div>
+                <div class="detail-price" id="detail-price-display">₹ 51.70 – ₹ 58.50</div>
+                <p class="detail-description">
+                    The premium Woven Armchair combines style and comfort. Perfectly designed for modern living spaces,
+                    its ergonomic build and fine materials make it a centerpiece of choice for connoisseurs of home
+                    decor.
+                </p>
+
+                <div class="detail-options">
+                    <div class="option-group">
+                        <label>Colors</label>
+                        <div class="color-swatches">
+                            <div class="swatch active" data-color="blue" style="background-color: #3b5998;"
+                                data-price="58.50"><i class="fa-solid fa-check"></i></div>
+                            <div class="swatch" data-color="purple" style="background-color: #8e44ad;"
+                                data-price="54.20"><i class="fa-solid fa-check"></i></div>
+                            <div class="swatch" data-color="clear" style="background-color: #ecf0f1;"
+                                data-price="51.70"><i class="fa-solid fa-check"></i></div>
+                        </div>
+                    </div>
+
+                    <div class="detail-action-row">
+                        <div class="qty-selector">
+                            <button class="qty-btn" id="qty-minus">-</button>
+                            <span id="qty-value">1</span>
+                            <button class="qty-btn" id="qty-plus">+</button>
+                        </div>
+                        <button class="add-to-cart-btn" id="item-add-to-cart">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 360 Viewer Section -->
+    <section class="room-viewer-section">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="subheading">DIVERSE RANGE</span>
+                <h2 class="main-heading serif">Customized Furniture's</h2>
+            </div>
+
+            <div class="viewer-layout">
+                <!-- Viewer Column -->
+                <div class="viewer-column">
+                    <div class="viewer-container" id="panorama-container">
+                        <img src="assets/360-img-06.webp" alt="360 Room View" class="panorama-img" id="panorama-img">
+
+                        <div class="viewer-overlay-top">
+                            <button class="viewer-icon-btn" id="viewer-fullscreen"><i
+                                    class="fa-solid fa-expand"></i></button>
+                        </div>
+
+                        <div class="viewer-overlay-bottom-center">
+                            <div class="circular-360-btn">
+                                <i class="fa-solid fa-arrows-rotate"></i>
+                                <span>360°</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Categories Grid Column -->
+                <div class="categories-column">
+                    <div class="category-grid-buttons">
+                        <button class="cat-grid-btn" data-room="dining" data-img="assets/360-img-02.webp">
+                            <i class="fa-solid fa-utensils"></i>
+                            <span>Dining Room</span>
+                        </button>
+                        <button class="cat-grid-btn" data-room="living" data-img="assets/360-img-07.webp">
+                            <i class="fa-solid fa-couch"></i>
+                            <span>Living Room</span>
+                        </button>
+                        <button class="cat-grid-btn" data-room="kitchen" data-img="assets/360-img-03.webp">
+                            <i class="fa-solid fa-kitchen-set"></i>
+                            <span>Kitchen</span>
+                        </button>
+                        <button class="cat-grid-btn" data-room="office" data-img="assets/360-img-08.webp">
+                            <i class="fa-solid fa-briefcase"></i>
+                            <span>Office</span>
+                        </button>
+                        <button class="cat-grid-btn active" data-room="bedroom" data-img="assets/360-img-06.webp">
+                            <i class="fa-solid fa-bed"></i>
+                            <span>Bed Room</span>
+                        </button>
+                        <button class="cat-grid-btn" data-room="waiting" data-img="assets/360-img-02.webp">
+                            <!-- Reusing an image for variety if 09/10 not provided -->
+                            <i class="fa-solid fa-briefcase"></i>
+                            <span>Waiting Hall</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Special Team Section -->
+    <section class="team-section">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="subheading">COMFORT CRAFTERS</span>
+                <h2 class="main-heading serif">Special Team</h2>
+            </div>
+
+            <div class="team-grid">
+                <!-- Member 1 -->
+                <div class="team-card">
+                    <div class="member-img-container">
+                        <img src="assets/portrait-happy-smiling-young-businessman-brown-suit-isolated-white-wall.webp"
+                            alt="Charles Carter">
+                        <div class="social-hover-overlay">
+                            <div class="social-icons-row">
+                                <a href="index404.html" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="index404.html" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="index404.html" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+                                <a href="index404.html" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h4 class="member-name serif">Charles Carter</h4>
+                        <p class="member-role">CEO & Founder</p>
+                    </div>
+                </div>
+
+                <!-- Member 2 -->
+                <div class="team-card">
+                    <div class="member-img-container">
+                        <img src="assets/stock-photo-portrait-stylish-businesswoman-with-braid-sunglasses-wearing-fashionable-bright-purple-suit-trench-coat-her-shoulders-she-is-holding-luxurious-leather-bag-her-hand.webp"
+                            alt="Lina Hendrick">
+                        <div class="social-hover-overlay">
+                            <div class="social-icons-row">
+                                <a href="index404.html" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="index404.html" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="index404.html" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+                                <a href="index404.html" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h4 class="member-name serif">Lina Hendrick</h4>
+                        <p class="member-role">Product Designer</p>
+                    </div>
+                </div>
+
+                <!-- Member 3 -->
+                <div class="team-card">
+                    <div class="member-img-container">
+                        <img src="assets/young-confident-businessman-looking-camera.webp" alt="David Miller">
+                        <div class="social-hover-overlay">
+                            <div class="social-icons-row">
+                                <a href="index404.html" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="index404.html" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="index404.html" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+                                <a href="index404.html" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h4 class="member-name serif">David Miller</h4>
+                        <p class="member-role">Lead Developer</p>
+                    </div>
+                </div>
+
+                <!-- Member 4 -->
+                <div class="team-card">
+                    <div class="member-img-container">
+                        <img src="assets/portrait-happy-smiling-young-businessman-blue-suit-isolated-white-wall.webp"
+                            alt="Robert Wilson">
+                        <div class="social-hover-overlay">
+                            <div class="social-icons-row">
+                                <a href="index404.html" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="index404.html" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="index404.html" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+                                <a href="index404.html" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h4 class="member-name serif">Robert Wilson</h4>
+                        <p class="member-role">Marketing Head</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Essential Collection Showcase -->
+    <section class="essential-collection">
+        <div class="container essential-container">
+            <div class="essential-layout">
+                <!-- Large Featured Image -->
+                <div class="essential-featured fade-in-up">
+                    <div class="featured-image-wrapper">
+                        <img src="assets/luxury-modern-living-room-with-rustic-elegance-generated-by-ai.webp"
+                            alt="Luxury Living Room">
+                        <div class="featured-overlay">
+                            <span class="collection-tag">EST. 2024</span>
+                            <h3 class="featured-title serif">The Art of Living</h3>
+                            <a href="index404.html" class="btn-link">EXPLORE SPACE <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Curated Grid -->
+                <div class="essential-grid">
+                    <div class="grid-header fade-in-up">
+                        <span class="subheading">CURATED SELECTION</span>
+                        <h2 class="main-heading serif">Essential <br>Pieces</h2>
+                        <p>Hand-picked furniture that defines modern comfort and timeless style.</p>
+                    </div>
+
+                    <div class="essential-items-grid">
+                        <div class="essential-item fade-in-up delay-1">
+                            <div class="item-img">
+                                <img src="assets/66f2a79ad6f4de59433718a6_banner-chair-new.webp" alt="Minimalist Chair">
+                            </div>
+                            <div class="item-info">
+                                <h4>Nordic Chair</h4>
+                                <span>₹ 245.00</span>
+                            </div>
+                        </div>
+                        <div class="essential-item fade-in-up delay-2">
+                            <div class="item-img">
+                                <img src="assets/Teapoy-Counter-Img.webp" alt="Center Table">
+                            </div>
+                            <div class="item-info">
+                                <h4>Woven Teapoy</h4>
+                                <span>₹ 180.00</span>
+                            </div>
+                        </div>
+                        <div class="essential-item fade-in-up delay-3">
+                            <div class="item-img">
+                                <img src="assets/pexels-rachel-claire-5865155.webp" alt="Modern Sofa">
+                            </div>
+                            <div class="item-info">
+                                <h4>Cloud Sofa</h4>
+                                <span>₹ 850.00</span>
+                            </div>
+                        </div>
+                        <div class="essential-item fade-in-up delay-4">
+                            <div class="item-img">
+                                <img src="assets/pexels-blankspace-2647714.webp" alt="Decor Vase">
+                            </div>
+                            <div class="item-info">
+                                <h4>Ceramic Vase</h4>
+                                <span>₹ 45.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Words From Our Customers Section -->
+    <section class="customers-section">
+        <div class="container">
+            <div class="section-header centered nav-header">
+                <div class="nav-arrow left"><i class="fa-solid fa-chevron-left"></i></div>
+                <h2 class="main-heading serif">Words From Our Customers</h2>
+                <div class="nav-arrow right"><i class="fa-solid fa-chevron-right"></i></div>
+            </div>
+
+            <div class="customers-grid">
+                <!-- Testimonial 1 -->
+                <div class="customer-card">
+                    <div class="customer-profile-header">
+                        <div class="avatar-container">
+                            <img src="assets/portrait-happy-smiling-young-businessman-brown-suit-isolated-white-wall.webp"
+                                alt="Charles Carter">
+                        </div>
+                        <div class="customer-info">
+                            <h4 class="customer-name serif">Charles Carter</h4>
+                            <p class="customer-location">USA</p>
+                        </div>
+                    </div>
+                    <div class="customer-body">
+                        <div class="stars-row">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+                        <p class="customer-text">Enim nulla aliquet porttitor lacus luctus accumsan tortor. Lacinia quis
+                            vel eros donec ac odio tempor orci dapibus. Sapien nec sagittis aliquam malesuada bibendum
+                            arcu vitae.</p>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="customer-card">
+                    <div class="customer-profile-header">
+                        <div class="avatar-container">
+                            <img src="assets/stock-photo-portrait-stylish-businesswoman-with-braid-sunglasses-wearing-fashionable-bright-purple-suit-trench-coat-her-shoulders-she-is-holding-luxurious-leather-bag-her-hand.webp"
+                                alt="Lina Hendrick">
+                        </div>
+                        <div class="customer-info">
+                            <h4 class="customer-name serif">Lina Hendrick</h4>
+                            <p class="customer-location">GERMANY</p>
+                        </div>
+                    </div>
+                    <div class="customer-body">
+                        <div class="stars-row">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+                        <p class="customer-text">Rhoncus dolor purus non enim praesent elementum facilisis. Id eu nisl
+                            nunc mi ipsum. Tincidunt id purus non aliquet risus feugiat. Tincidunt dui ut ornare lectus
+                            sit amet est.</p>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="customer-card">
+                    <div class="customer-profile-header">
+                        <div class="avatar-container">
+                            <img src="assets/business-woman-happy-coat-street.webp" alt="Rosana Isabella">
+                        </div>
+                        <div class="customer-info">
+                            <h4 class="customer-name serif">Rosana Isabella</h4>
+                            <p class="customer-location">CHINA</p>
+                        </div>
+                    </div>
+                    <div class="customer-body">
+                        <div class="stars-row">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+                        <p class="customer-text">Leo a diam sollicitudin tempor id eu nisl nunc mi. Nec nam aliquam sem
+                            et tortor consequat. Enim eu turpis egestas pretium aenean pharetra. Scelerisque mauris
+                            pellentesque.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visit Our Blog Section -->
+    <section class="blog-section reveal-on-scroll">
+        <div class="container">
+            <div class="blog-header">
+                <div class="blog-titles">
+                    <span class="subheading">GET THE LATEST NEWS</span>
+                    <h2>Visit Our Blog</h2>
+                </div>
+                <a href="index404.html" class="btn-pill-orange">
+                    View All Blogs
+                    <span class="btn-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+            </div>
+
+            <div class="blog-grid">
+                <!-- Blog Post 1 -->
+                <div class="blog-card">
+                    <div class="blog-img-container">
+                        <img src="assets/pexels-kathekth-3049121.webp" alt="Blog Post 1">
+                    </div>
+                    <div class="blog-info">
+                        <span class="blog-tag">Interior Design</span>
+                        <div class="blog-meta">
+                            <span class="blog-date">MAY 27, 2024</span>
+                            <span class="blog-separator">•</span>
+                            <span class="blog-author">By Designer</span>
+                        </div>
+                        <h3 class="blog-title">The Modest Living Space Furnishings Ideas</h3>
+                        <p class="blog-excerpt">Etiam eu sapien sem. Suspendisse a massa justo. Cras eget lorem nunc.
+                            Fusce nec urna tempus tempus. Zion in interdum elit.</p>
+                        <a href="index404.html" class="read-more-link">Read More</a>
+                    </div>
+                </div>
+
+                <!-- Blog Post 2 -->
+                <div class="blog-card">
+                    <div class="blog-img-container">
+                        <img src="assets/pexels-charlotte-may-5825694.webp" alt="Blog Post 2">
+                    </div>
+                    <div class="blog-info">
+                        <span class="blog-tag">Home Decor</span>
+                        <div class="blog-meta">
+                            <span class="blog-date">MAY 27, 2024</span>
+                            <span class="blog-separator">•</span>
+                            <span class="blog-author">By Designer</span>
+                        </div>
+                        <h3 class="blog-title">Elevate Your Home With Stylish Furniture's And Decors</h3>
+                        <p class="blog-excerpt">Suspendisse a massa justo. Cras eget lorem nunc. Fusce nec urna tempus
+                            tempus. Zioin a interdum elit. Etiam eu sapien sem.</p>
+                        <a href="index404.html" class="read-more-link">Read More</a>
+                    </div>
+                </div>
+
+                <!-- Blog Post 3 -->
+                <div class="blog-card">
+                    <div class="blog-img-container">
+                        <img src="assets/pexels-artbovich-6480202.webp" alt="Blog Post 3">
+                    </div>
+                    <div class="blog-info">
+                        <span class="blog-tag">Luxury Living</span>
+                        <div class="blog-meta">
+                            <span class="blog-date">MAY 27, 2024</span>
+                            <span class="blog-separator">•</span>
+                            <span class="blog-author">By Designer</span>
+                        </div>
+                        <h3 class="blog-title">The Ultimate Guide To Buying Luxury Furniture</h3>
+                        <p class="blog-excerpt">Tuicin a interdum elit. Etiam eu sapien sem. Suspendisse a massa justo.
+                            Cras eget lorem nunc. Fusce nec urna tempus tempus.</p>
+                        <a href="index404.html" class="read-more-link">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Main Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1: Brand & Desc -->
+                <div class="footer-col col-brand">
+                    <h2 class="footer-logo serif"><a href="index.html"><img src="assets/logo.webp" alt="Stackly"
+                                style="height: 50px; width: auto;"></a></h2>
+                    <p class="footer-desc">Elevating your living spaces with premium furniture and timeless design. Our
+                        mission is to bring comfort and luxury into every home with innovative solutions.</p>
+                    <div class="footer-socials">
+                        <a href="index404.html"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="index404.html"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="index404.html"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="index404.html"><i class="fa-brands fa-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Useful Links -->
+                <div class="footer-col">
+                    <h4 class="footer-title">Useful Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">HOME</a></li>
+                        <li><a href="service.html">service</a></li>
+                        <li><a href="aboutus.html">aboutus</a></li>
+                        <li><a href="Blog.html">blog</a></li>
+                        <li><a href="Contactus.html">contactus</a></li>
+                        <li><a href="Login.html">login</a></li>
+                        <li><a href="dashboard.html">dashboard</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Support -->
+                <div class="footer-col">
+                    <h4 class="footer-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="index404.html">Your Account</a></li>
+                        <li><a href="index404.html">Press Release</a></li>
+                        <li><a href="index404.html">Store Locator</a></li>
+                        <li><a href="index404.html">Help Center</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Newsletter -->
+                <div class="footer-col col-newsletter">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="newsletter-text">Subscribe to get the latest updates and offers.</p>
+                    <form class="footer-newsletter"
+                        onsubmit="if(this.querySelector('input[type=email]').value){window.location='index404.html';return false;}">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+
+                <!-- Col 5: Insta Grid -->
+                <div class="footer-col insta-grid-col">
+                    <h4 class="footer-title">Follow @Stackly</h4>
+                    <div class="footer-insta-grid">
+                        <div class="footer-insta-item"><img src="assets/pexels-aju-bee-325140257-28287252.webp"
+                                alt="Insta Post"></div>
+                        <div class="footer-insta-item"><img src="assets/pexels-blankspace-2647714.webp"
+                                alt="Insta Post"></div>
+                        <div class="footer-insta-item"><img src="assets/pexels-hngstrm-3556225.webp" alt="Insta Post">
+                        </div>
+                        <div class="footer-insta-item"><img src="assets/pexels-maksgelatin-4352247.webp"
+                                alt="Insta Post"></div>
+                        <div class="footer-insta-item"><img src="assets/pexels-pixelpainter-11673010.webp"
+                                alt="Insta Post"></div>
+                        <div class="footer-insta-item"><img src="assets/pexels-rachel-claire-5865155.webp"
+                                alt="Insta Post"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Stackly Furniture. All Rights Reserved.</p>
+                    <div class="footer-bottom-links">
+                        <a href="index404.html">Privacy Policy</a>
+                        <a href="index404.html">Terms of Service</a>
+                        <a href="index404.html">Cookies Settings</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-drawer-overlay" id="cart-drawer">
+        <div class="cart-drawer">
+            <div class="cart-header">
+                <h2>SHOPPING CART</h2>
+                <button id="cart-close" class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="cart-body">
+                <div class="empty-cart-msg">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <p>No products in the cart.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly | Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* ─── Dashboard Page Styles ─── */
+        .db-hero {
+            background: linear-gradient(135deg, #0a0a0a 0%, #111827 50%, #0a0a0a 100%);
+            padding: 180px 0 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .db-hero::before {
+            content: '';
+            position: absolute;
+            top: -200px;
+            right: -200px;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(217, 119, 54, 0.12) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .db-hero-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .db-hero-left h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 56px;
+            line-height: 1.1;
+            margin-bottom: 16px;
+        }
+
+        .db-hero-left h1 span {
+            color: #d97736;
+        }
+
+        .db-hero-left p {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 16px;
+            margin-bottom: 32px;
+        }
+
+        .db-hero-badges {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .db-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 50px;
+            padding: 8px 18px;
+            font-size: 13px;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .db-badge i {
+            color: #d97736;
+            font-size: 12px;
+        }
+
+        .db-hero-right {
+            display: flex;
+            gap: 16px;
+            flex-shrink: 0;
+        }
+
+        .db-hero-kpi {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            padding: 24px 28px;
+            text-align: center;
+            min-width: 130px;
+        }
+
+        .db-hero-kpi .kpi-val {
+            font-size: 32px;
+            font-weight: 700;
+            color: #d97736;
+            display: block;
+        }
+
+        .db-hero-kpi .kpi-lbl {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.4);
+            margin-top: 4px;
+            letter-spacing: 0.5px;
+        }
+
+        /* ─── Dashboard Body ─── */
+        .db-section {
+            background: #0d0d0d;
+            padding: 80px 0;
+        }
+
+        .db-section-alt {
+            background: #111111;
+        }
+
+        .db-section-title {
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: #d97736;
+            margin-bottom: 8px;
+        }
+
+        .db-section-heading {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            margin-bottom: 50px;
+            line-height: 1.15;
+        }
+
+        /* Stats Grid */
+        .db-stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-bottom: 50px;
+        }
+
+        .db-stat-card {
+            background: linear-gradient(135deg, #161616 0%, #1a1a1a 100%);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 20px;
+            padding: 32px 28px;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .db-stat-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+        }
+
+        .db-stat-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #d97736, rgba(217, 119, 54, 0.2));
+            border-radius: 20px 20px 0 0;
+        }
+
+        .db-stat-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 14px;
+            background: rgba(217, 119, 54, 0.12);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #d97736;
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .db-stat-val {
+            font-size: 36px;
+            font-weight: 700;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        .db-stat-lbl {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.45);
+            margin-bottom: 16px;
+        }
+
+        .db-stat-change {
+            font-size: 12px;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 4px 10px;
+            border-radius: 20px;
+        }
+
+        .db-stat-change.up {
+            background: rgba(34, 197, 94, 0.12);
+            color: #22c55e;
+        }
+
+        .db-stat-change.down {
+            background: rgba(239, 68, 68, 0.12);
+            color: #ef4444;
+        }
+
+        /* Charts & Panels Row */
+        .db-panels {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            margin-bottom: 24px;
+        }
+
+        .db-panel {
+            background: #161616;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 20px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .db-panel-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 24px 28px 18px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .db-panel-header h3 {
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .db-panel-header span {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.35);
+        }
+
+        .db-panel-body {
+            padding: 24px 28px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* Feature Image Panel */
+        .db-feature-image {
+            width: 100%;
+            height: 100%;
+            min-height: 350px;
+            background: url('assets/luxury-modern-living-room-with-rustic-elegance-generated-by-ai.webp') no-repeat center center;
+            background-size: cover;
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            display: flex;
+            align-items: flex-end;
+            padding: 30px;
+            transition: transform 0.5s ease;
+        }
+
+        .db-feature-image:hover {
+            transform: scale(1.02);
+        }
+
+        .db-feature-overlay {
+            background: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 20px 25px;
+            width: 100%;
+        }
+
+        .db-feature-overlay h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 20px;
+            color: white;
+            margin-bottom: 5px;
+        }
+
+        .db-feature-overlay p {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.7);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Line Chart SVG */
+        .db-line-chart-svg {
+            width: 100%;
+            height: 100%;
+            overflow: visible;
+        }
+
+        .db-line-path {
+            fill: none;
+            stroke: #d97736;
+            stroke-width: 3;
+            stroke-linecap: round;
+            filter: drop-shadow(0 0 8px rgba(217, 119, 54, 0.6));
+            stroke-dasharray: 1000;
+            stroke-dashoffset: 1000;
+            animation: drawLine 2s ease forwards;
+        }
+
+        @keyframes drawLine {
+            to {
+                stroke-dashoffset: 0;
+            }
+        }
+
+        .db-line-point {
+            fill: #161616;
+            stroke: #d97736;
+            stroke-width: 2;
+            r: 4;
+            transition: r 0.3s ease, fill 0.3s ease;
+            cursor: pointer;
+        }
+
+        .db-line-point:hover {
+            r: 6;
+            fill: #d97736;
+        }
+
+        /* Donut Styling Fix */
+        .db-donut-wrap {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            width: 100%;
+        }
+
+        .db-donut {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: conic-gradient(#d97736 0% 38%, #3b82f6 38% 63%, #22c55e 63% 82%, #a855f7 82% 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .db-donut::after {
+            content: '';
+            position: absolute;
+            width: 90px;
+            height: 90px;
+            background: #161616;
+            border-radius: 50%;
+        }
+
+        .db-donut-legend {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 100%;
+        }
+
+        .db-legend-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 13px;
+        }
+
+        .db-legend-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        .db-legend-label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .db-legend-pct {
+            font-weight: 700;
+            color: white;
+        }
+
+        /* Bottom Row */
+        .db-bottom {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 24px;
+            margin-bottom: 24px;
+        }
+
+        /* Orders Table */
+        .db-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .db-table th {
+            text-align: left;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.3);
+            padding: 0 0 14px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .db-table td {
+            padding: 14px 0;
+            font-size: 13px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            color: rgba(255, 255, 255, 0.8);
+            vertical-align: middle;
+        }
+
+        .db-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .db-order-product {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .db-order-img {
+            width: 38px;
+            height: 38px;
+            border-radius: 8px;
+            object-fit: cover;
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .db-order-name {
+            font-weight: 600;
+            font-size: 13px;
+        }
+
+        .db-status {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        .db-status.delivered {
+            background: rgba(34, 197, 94, 0.12);
+            color: #22c55e;
+        }
+
+        .db-status.pending {
+            background: rgba(245, 158, 11, 0.12);
+            color: #f59e0b;
+        }
+
+        .db-status.shipped {
+            background: rgba(59, 130, 246, 0.12);
+            color: #3b82f6;
+        }
+
+        .db-status.cancelled {
+            background: rgba(239, 68, 68, 0.12);
+            color: #ef4444;
+        }
+
+        /* Top Products */
+        .db-product-rank {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .db-product-rank:last-child {
+            border-bottom: none;
+        }
+
+        .db-rank-num {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: rgba(217, 119, 54, 0.12);
+            border: 1px solid rgba(217, 119, 54, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            font-weight: 700;
+            color: #d97736;
+            flex-shrink: 0;
+        }
+
+        .db-rank-img {
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        .db-rank-info {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .db-rank-name {
+            font-size: 13px;
+            font-weight: 600;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .db-rank-cat {
+            font-size: 11px;
+            color: rgba(255, 255, 255, 0.35);
+            margin-top: 2px;
+        }
+
+        .db-rank-rev {
+            font-size: 13px;
+            font-weight: 700;
+            color: #d97736;
+            flex-shrink: 0;
+        }
+
+        /* Activity Feed */
+        .db-activity {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            padding: 14px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .db-activity:last-child {
+            border-bottom: none;
+        }
+
+        .db-act-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 15px;
+            flex-shrink: 0;
+        }
+
+        .db-act-icon.order {
+            background: rgba(217, 119, 54, 0.12);
+            color: #d97736;
+        }
+
+        .db-act-icon.review {
+            background: rgba(245, 158, 11, 0.12);
+            color: #f59e0b;
+        }
+
+        .db-act-icon.newuser {
+            background: rgba(34, 197, 94, 0.12);
+            color: #22c55e;
+        }
+
+        .db-act-icon.ret {
+            background: rgba(239, 68, 68, 0.12);
+            color: #ef4444;
+        }
+
+        .db-act-text p {
+            font-size: 13px;
+            line-height: 1.4;
+            color: rgba(255, 255, 255, 0.85);
+        }
+
+        .db-act-text span {
+            font-size: 11px;
+            color: rgba(255, 255, 255, 0.3);
+            margin-top: 3px;
+            display: block;
+        }
+
+        /* ─── Responsive ─── */
+        @media (max-width: 1200px) {
+            .db-stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .db-panels {
+                grid-template-columns: 1fr;
+            }
+
+            .db-bottom {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .db-hero {
+                padding: 150px 0 60px;
+            }
+
+            .db-hero-inner {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .db-hero-left h1 {
+                font-size: 36px;
+            }
+
+            .db-hero-right {
+                flex-wrap: wrap;
+            }
+
+            .db-hero-kpi {
+                min-width: 110px;
+                padding: 18px 20px;
+            }
+
+            .db-hero-kpi .kpi-val {
+                font-size: 24px;
+            }
+
+            .db-stats {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .db-bottom {
+                grid-template-columns: 1fr;
+            }
+
+            .db-section-heading {
+                font-size: 30px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .db-stats {
+                grid-template-columns: 1fr;
+            }
+
+            .db-hero-right {
+                width: 100%;
+            }
+
+            .db-hero-kpi {
+                flex: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Page Loader -->
+    <div id="page-loader">
+        <div class="word" id="loader-word">STACKLY...</div>
+        <div class="overlay"></div>
+    </div>
+
+    <!-- ═══ HEADER (exact same as index.html) ═══ -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-inner">
+                <div class="logo"><a href="index.html"><img src="assets/logo.webp" alt="Stackly"
+                            style="height: 60px; width: auto;"></a></div>
+                <nav class="nav-links" id="nav-menu">
+                    <button class="mobile-close-btn" id="mobile-close"><i class="fa-solid fa-xmark"></i></button>
+                    <div class="nav-dropdown">
+                        <a href="javascript:void(0)" class="dropdown-toggle">Home <i class="fa-solid fa-chevron-down"
+                                style="font-size: 10px; margin-left: 5px;"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="index.html">HOME 1</a>
+                            <a href="home2.html">HOME 2</a>
+                        </div>
+                    </div>
+                    <a href="service.html">service</a>
+                    <a href="aboutus.html">aboutus</a>
+                    <a href="Blog.html">blog</a>
+                    <a href="Contactus.html">contactus</a>
+                    <a href="Login.html">login</a>
+                    <a href="dashboard.html" class="active">dashboard</a>
+                </nav>
+                <div class="header-icons">
+                    <button class="icon-btn" onclick="window.location.href='index404.html'"><i
+                            class="fa-solid fa-magnifying-glass"></i></button>
+                    <button class="icon-btn" id="cart-open-btn" onclick="window.location.href='index404.html'">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="cart-count" id="header-cart-count">0</span>
+                    </button>
+                    <button class="icon-btn mobile-menu-toggle" id="mobile-menu-toggle">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ═══ DASHBOARD HERO ═══ -->
+    <section class="db-hero">
+        <div class="container">
+            <div class="db-hero-inner">
+                <div class="db-hero-left">
+                    <p
+                        style="color:#d97736;font-size:12px;letter-spacing:3px;font-weight:700;margin-bottom:18px;text-transform:uppercase;">
+                        STACKLY ADMIN</p>
+                    <h1>Welcome Back,<br><span>Dashboard</span> Overview</h1>
+                    <p>Wednesday, 5 March 2026 &nbsp;·&nbsp; All systems operational</p>
+                    <div class="db-hero-badges">
+                        <span class="db-badge"><i class="fa-solid fa-circle-check"></i> Live Data</span>
+                        <span class="db-badge"><i class="fa-solid fa-arrow-trend-up"></i> +18.2% this month</span>
+                        <span class="db-badge"><i class="fa-solid fa-bell"></i> 8 Alerts</span>
+                    </div>
+                </div>
+                <div class="db-hero-right">
+                    <div class="db-hero-kpi">
+                        <span class="kpi-val">₹8.4L</span>
+                        <div class="kpi-lbl">Revenue</div>
+                    </div>
+                    <div class="db-hero-kpi">
+                        <span class="kpi-val">1,284</span>
+                        <div class="kpi-lbl">Orders</div>
+                    </div>
+                    <div class="db-hero-kpi">
+                        <span class="kpi-val">4.9★</span>
+                        <div class="kpi-lbl">Rating</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ STATS CARDS ═══ -->
+    <section class="db-section">
+        <div class="container">
+            <p class="db-section-title">Overview</p>
+            <h2 class="db-section-heading">Key Metrics</h2>
+
+            <div class="db-stats">
+                <div class="db-stat-card">
+                    <div class="db-stat-icon"><i class="fa-solid fa-indian-rupee-sign"></i></div>
+                    <span class="db-stat-val">₹8.4L</span>
+                    <div class="db-stat-lbl">Total Revenue</div>
+                    <span class="db-stat-change up"><i class="fa-solid fa-arrow-trend-up"></i> +18.2%</span>
+                </div>
+                <div class="db-stat-card">
+                    <div class="db-stat-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                    <span class="db-stat-val">1,284</span>
+                    <div class="db-stat-lbl">Total Orders</div>
+                    <span class="db-stat-change up"><i class="fa-solid fa-arrow-trend-up"></i> +9.5%</span>
+                </div>
+                <div class="db-stat-card">
+                    <div class="db-stat-icon"><i class="fa-solid fa-users"></i></div>
+                    <span class="db-stat-val">4,520</span>
+                    <div class="db-stat-lbl">Active Customers</div>
+                    <span class="db-stat-change down"><i class="fa-solid fa-arrow-trend-down"></i> -2.1%</span>
+                </div>
+                <div class="db-stat-card">
+                    <div class="db-stat-icon"><i class="fa-solid fa-star"></i></div>
+                    <span class="db-stat-val">4.9</span>
+                    <div class="db-stat-lbl">Avg. Rating</div>
+                    <span class="db-stat-change up"><i class="fa-solid fa-arrow-trend-up"></i> +0.3</span>
+                </div>
+            </div>
+
+            <!-- Charts Row -->
+            <div class="db-panels">
+                <!-- Featured Space Image -->
+                <div class="db-panel">
+                    <div class="db-feature-image" style="height: 100%; min-height: 250px;">
+                        <div class="db-feature-overlay">
+                            <p>Featured Design</p>
+                            <h4>Rustic Elegance Suite</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Revenue Trend Line Chart -->
+                <div class="db-panel">
+                    <div class="db-panel-header">
+                        <h3>Revenue Trend</h3>
+                        <span>Overall growth trajectory</span>
+                    </div>
+                    <div class="db-panel-body">
+                        <div class="db-chart-container">
+                            <div class="db-chart-grid">
+                                <div class="db-grid-line"></div>
+                                <div class="db-grid-line"></div>
+                                <div class="db-grid-line"></div>
+                                <div class="db-grid-line"></div>
+                                <div class="db-grid-line"></div>
+                            </div>
+                            <svg class="db-line-chart-svg" viewBox="0 0 500 250">
+                                <polyline class="db-line-path" points="
+                                    0,200 
+                                    45,180 
+                                    90,140 
+                                    135,160 
+                                    180,100 
+                                    225,120 
+                                    270,80 
+                                    315,100 
+                                    360,40 
+                                    405,60 
+                                    450,20 
+                                    500,30" />
+                                <circle class="db-line-point" cx="45" cy="180" />
+                                <title>May: ₹60k</title>
+                                <circle class="db-line-point" cx="135" cy="160" />
+                                <title>Jul: ₹75k</title>
+                                <circle class="db-line-point" cx="225" cy="120" />
+                                <title>Sep: ₹80k</title>
+                                <circle class="db-line-point" cx="315" cy="100" />
+                                <title>Nov: ₹90k</title>
+                                <circle class="db-line-point" cx="405" cy="60" />
+                                <title>Jan: ₹70k</title>
+                                <circle class="db-line-point" cx="500" cy="30" />
+                                <title>Mar: ₹72k</title>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Customer Segments & Activity -->
+            <div class="db-panels" style="margin-top:24px;">
+                <!-- Donut Chart -->
+                <div class="db-panel">
+                    <div class="db-panel-header">
+                        <h3>Customer Segments</h3>
+                        <span>by loyalty</span>
+                    </div>
+                    <div class="db-panel-body">
+                        <div class="db-donut-wrap">
+                            <div class="db-donut"></div>
+                            <div class="db-donut-legend">
+                                <div class="db-legend-item">
+                                    <div class="db-legend-label">
+                                        <div class="db-legend-dot" style="background:#d97736"></div>
+                                        New Customers
+                                    </div>
+                                    <span class="db-legend-pct">38%</span>
+                                </div>
+                                <div class="db-legend-item">
+                                    <div class="db-legend-label">
+                                        <div class="db-legend-dot" style="background:#3b82f6"></div>
+                                        Returning
+                                    </div>
+                                    <span class="db-legend-pct">25%</span>
+                                </div>
+                                <div class="db-legend-item">
+                                    <div class="db-legend-label">
+                                        <div class="db-legend-dot" style="background:#22c55e"></div>
+                                        Loyal
+                                    </div>
+                                    <span class="db-legend-pct">19%</span>
+                                </div>
+                                <div class="db-legend-item">
+                                    <div class="db-legend-label">
+                                        <div class="db-legend-dot" style="background:#a855f7"></div>
+                                        Corporate
+                                    </div>
+                                    <span class="db-legend-pct">18%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="db-panel">
+                    <div class="db-panel-header">
+                        <h3>Recent Activity</h3>
+                        <span>today</span>
+                    </div>
+                    <div class="db-panel-body" style="padding-top:8px;">
+                        <div class="db-activity">
+                            <div class="db-act-icon order"><i class="fa-solid fa-bag-shopping"></i></div>
+                            <div class="db-act-text">
+                                <p>New order placed — #ORD-2285</p>
+                                <span>2 minutes ago</span>
+                            </div>
+                        </div>
+                        <div class="db-activity">
+                            <div class="db-act-icon review"><i class="fa-solid fa-star"></i></div>
+                            <div class="db-act-text">
+                                <p>New 5-star review on Sofa Set</p>
+                                <span>14 minutes ago</span>
+                            </div>
+                        </div>
+                        <div class="db-activity">
+                            <div class="db-act-icon newuser"><i class="fa-solid fa-user-plus"></i></div>
+                            <div class="db-act-text">
+                                <p>New customer signed up</p>
+                                <span>1 hour ago</span>
+                            </div>
+                        </div>
+                        <div class="db-activity">
+                            <div class="db-act-icon ret"><i class="fa-solid fa-arrow-rotate-left"></i></div>
+                            <div class="db-act-text">
+                                <p>Return request — #ORD-2278</p>
+                                <span>3 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="db-activity">
+                            <div class="db-act-icon order"><i class="fa-solid fa-bag-shopping"></i></div>
+                            <div class="db-act-text">
+                                <p>Order shipped — #ORD-2274</p>
+                                <span>5 hours ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Row -->
+            <div class="db-bottom">
+                <!-- Recent Orders -->
+                <div class="db-panel">
+                    <div class="db-panel-header">
+                        <h3>Recent Orders</h3>
+                        <span>last 7 days</span>
+                    </div>
+                    <div class="db-panel-body" style="padding-top:8px;">
+                        <table class="db-table">
+                            <thead>
+                                <tr>
+                                    <th>Product</th>
+                                    <th>Order ID</th>
+                                    <th>Amount</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="db-order-product">
+                                            <img src="assets/66f2a79ad6f4de59433718a6_banner-chair-new.webp"
+                                                class="db-order-img" alt="">
+                                            <span class="db-order-name">Premium Armchair</span>
+                                        </div>
+                                    </td>
+                                    <td style="color:rgba(255,255,255,0.4)">#2285</td>
+                                    <td>₹58,500</td>
+                                    <td><span class="db-status delivered">Delivered</span></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="db-order-product">
+                                            <img src="assets/pexels-rachel-claire-5865155.webp" class="db-order-img"
+                                                alt="">
+                                            <span class="db-order-name">Nordic Bed</span>
+                                        </div>
+                                    </td>
+                                    <td style="color:rgba(255,255,255,0.4)">#2284</td>
+                                    <td>₹1,20,000</td>
+                                    <td><span class="db-status shipped">Shipped</span></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="db-order-product">
+                                            <img src="assets/Teapoy-Counter-Img.webp" class="db-order-img" alt="">
+                                            <span class="db-order-name">Artisan Teapoy</span>
+                                        </div>
+                                    </td>
+                                    <td style="color:rgba(255,255,255,0.4)">#2283</td>
+                                    <td>₹34,000</td>
+                                    <td><span class="db-status pending">Pending</span></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="db-order-product">
+                                            <img src="assets/pexels-artbovich-6480202.webp" class="db-order-img" alt="">
+                                            <span class="db-order-name">Velvet Armchair</span>
+                                        </div>
+                                    </td>
+                                    <td style="color:rgba(255,255,255,0.4)">#2282</td>
+                                    <td>₹42,000</td>
+                                    <td><span class="db-status delivered">Delivered</span></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="db-order-product">
+                                            <img src="assets/pexels-blankspace-2647714.webp" class="db-order-img"
+                                                alt="">
+                                            <span class="db-order-name">Living Room Set</span>
+                                        </div>
+                                    </td>
+                                    <td style="color:rgba(255,255,255,0.4)">#2281</td>
+                                    <td>₹2,40,000</td>
+                                    <td><span class="db-status cancelled">Cancelled</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Top Products -->
+                <div class="db-panel">
+                    <div class="db-panel-header">
+                        <h3>Top Products</h3>
+                        <span>by revenue</span>
+                    </div>
+                    <div class="db-panel-body" style="padding-top:8px;">
+                        <div class="db-product-rank">
+                            <span class="db-rank-num">1</span>
+                            <img src="assets/pexels-aju-bee-325140257-28906482.webp" class="db-rank-img" alt="">
+                            <div class="db-rank-info">
+                                <div class="db-rank-name">Luxe Sectional</div>
+                                <div class="db-rank-cat">Sofas &amp; Seating</div>
+                            </div>
+                            <span class="db-rank-rev">₹8.2L</span>
+                        </div>
+                        <div class="db-product-rank">
+                            <span class="db-rank-num">2</span>
+                            <img src="assets/pexels-rachel-claire-5865155.webp" class="db-rank-img" alt="">
+                            <div class="db-rank-info">
+                                <div class="db-rank-name">Nordic Bed</div>
+                                <div class="db-rank-cat">Beds &amp; Mattresses</div>
+                            </div>
+                            <span class="db-rank-rev">₹5.9L</span>
+                        </div>
+                        <div class="db-product-rank">
+                            <span class="db-rank-num">3</span>
+                            <img src="assets/Teapoy-Counter-Img.webp" class="db-rank-img" alt="">
+                            <div class="db-rank-info">
+                                <div class="db-rank-name">Artisan Teapoy</div>
+                                <div class="db-rank-cat">Tables &amp; Desks</div>
+                            </div>
+                            <span class="db-rank-rev">₹3.4L</span>
+                        </div>
+                        <div class="db-product-rank">
+                            <span class="db-rank-num">4</span>
+                            <img src="assets/pexels-artbovich-6480202.webp" class="db-rank-img" alt="">
+                            <div class="db-rank-info">
+                                <div class="db-rank-name">Velvet Armchair</div>
+                                <div class="db-rank-cat">Sofas &amp; Seating</div>
+                            </div>
+                            <span class="db-rank-rev">₹2.1L</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="db-panel">
+                    <div class="db-panel-header">
+                        <h3>Recent Activity</h3>
+                        <span>today</span>
+                    </div>
+                    <div class="db-panel-body" style="padding-top:8px;">
+                        <div class="db-activity">
+                            <div class="db-act-icon order"><i class="fa-solid fa-bag-shopping"></i></div>
+                            <div class="db-act-text">
+                                <p>New order placed — #ORD-2285</p>
+                                <span>2 minutes ago</span>
+                            </div>
+                        </div>
+                        <div class="db-activity">
+                            <div class="db-act-icon review"><i class="fa-solid fa-star"></i></div>
+                            <div class="db-act-text">
+                                <p>New 5-star review on Sofa Set</p>
+                                <span>14 minutes ago</span>
+                            </div>
+                        </div>
+                        <div class="db-activity">
+                            <div class="db-act-icon newuser"><i class="fa-solid fa-user-plus"></i></div>
+                            <div class="db-act-text">
+                                <p>New customer signed up</p>
+                                <span>1 hour ago</span>
+                            </div>
+                        </div>
+                        <div class="db-activity">
+                            <div class="db-act-icon ret"><i class="fa-solid fa-arrow-rotate-left"></i></div>
+                            <div class="db-act-text">
+                                <p>Return request — #ORD-2278</p>
+                                <span>3 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="db-activity">
+                            <div class="db-act-icon order"><i class="fa-solid fa-bag-shopping"></i></div>
+                            <div class="db-act-text">
+                                <p>Order shipped — #ORD-2274</p>
+                                <span>5 hours ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ FOOTER (exact same as index.html) ═══ -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1: Brand & Desc -->
+                <div class="footer-col col-brand">
+                    <h2 class="footer-logo serif"><a href="index.html"><img src="assets/logo.webp" alt="Stackly"
+                                style="height: 50px; width: auto;"></a></h2>
+                    <p class="footer-desc">Elevating your living spaces with premium furniture and timeless design. Our
+                        mission is to bring comfort and luxury into every home with innovative solutions.</p>
+                    <div class="footer-socials">
+                        <a href="index404.html"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="index404.html"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="index404.html"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="index404.html"><i class="fa-brands fa-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Useful Links -->
+                <div class="footer-col">
+                    <h4 class="footer-title">Useful Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">HOME</a></li>
+                        <li><a href="service.html">service</a></li>
+                        <li><a href="aboutus.html">aboutus</a></li>
+                        <li><a href="Blog.html">blog</a></li>
+                        <li><a href="Contactus.html">contactus</a></li>
+                        <li><a href="Login.html">login</a></li>
+                        <li><a href="dashboard.html">dashboard</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Support -->
+                <div class="footer-col">
+                    <h4 class="footer-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="index404.html">Your Account</a></li>
+                        <li><a href="index404.html">Press Release</a></li>
+                        <li><a href="index404.html">Store Locator</a></li>
+                        <li><a href="index404.html">Help Center</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Newsletter -->
+                <div class="footer-col col-newsletter">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="newsletter-text">Subscribe to get the latest updates and offers.</p>
+                    <form class="footer-newsletter"
+                        onsubmit="if(this.querySelector('input[type=email]').value){window.location='index404.html';return false;}">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+
+                <!-- Col 5: Insta Grid -->
+                <div class="footer-col insta-grid-col">
+                    <h4 class="footer-title">Follow @Stackly</h4>
+                    <div class="footer-insta-grid">
+                        <div class="footer-insta-item"><img src="assets/pexels-aju-bee-325140257-28287252.webp"
+                                alt="Insta Post"></div>
+                        <div class="footer-insta-item"><img src="assets/pexels-blankspace-2647714.webp"
+                                alt="Insta Post"></div>
+                        <div class="footer-insta-item"><img src="assets/pexels-hngstrm-3556225.webp" alt="Insta Post">
+                        </div>
+                        <div class="footer-insta-item"><img src="assets/pexels-maksgelatin-4352247.webp"
+                                alt="Insta Post"></div>
+                        <div class="footer-insta-item"><img src="assets/pexels-pixelpainter-11673010.webp"
+                                alt="Insta Post"></div>
+                        <div class="footer-insta-item"><img src="assets/pexels-rachel-claire-5865155.webp"
+                                alt="Insta Post"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Stackly Furniture. All Rights Reserved.</p>
+                    <div class="footer-bottom-links">
+                        <a href="index404.html">Privacy Policy</a>
+                        <a href="index404.html">Terms of Service</a>
+                        <a href="index404.html">Cookies Settings</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Drawer (same as index.html) -->
+    <div class="cart-drawer-overlay" id="cart-drawer">
+        <div class="cart-drawer">
+            <div class="cart-header">
+                <h2>SHOPPING CART</h2>
+                <button id="cart-close" class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="cart-body">
+                <div class="empty-cart-msg">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <p>No products in the cart.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- script.js handles page-loader, mobile menu, cart, etc. -->
+    <script src="script.js"></script>
+    <script>
+        function updateRadial(percent, value, month, el) {
+            const circle = document.getElementById('radial-bar');
+            const valText = document.getElementById('radial-val');
+            const monthText = document.getElementById('radial-month');
+
+            // 2 * PI * R where R=100 is 628.3
+            const offset = 628 - (percent / 100 * 628);
+            circle.style.strokeDashoffset = offset;
+            valText.innerText = value;
+            monthText.innerText = month;
+
+            // Update active state
+            document.querySelectorAll('.db-month-dot').forEach(dot => dot.classList.remove('active'));
+            el.classList.add('active');
+        }
+
+        // Initialize animation
+        window.onload = () => {
+            setTimeout(() => {
+                const activeDot = document.querySelector('.db-month-dot.active');
+                if (activeDot) activeDot.click();
+            }, 500);
+        };
+    </script>
+</body>
+
+</html>

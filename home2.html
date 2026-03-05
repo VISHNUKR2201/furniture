@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:,">
+    <title>Home 2 | Stackly Luxury Edition</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home2.css">
+</head>
+
+<body>
+
+    <!-- Page Loader -->
+    <div id="page-loader">
+        <div class="word" id="loader-word">STACKLY...</div>
+        <div class="overlay"></div>
+    </div>
+
+    <!-- Peapoy Refined Navigation Card -->
+    <header class="peapoy-nav">
+        <div class="container">
+            <a href="home2.html" class="peapoy-logo-box">
+                <img src="assets/logo.webp" alt="Stackly" style="height: 40px; filter: brightness(0) invert(1);">
+            </a>
+            <nav class="peapoy-menu">
+                <div class="peapoy-dropdown">
+                    <a href="#" class="peapoy-dropdown-trigger">HOME <i class="fa-solid fa-chevron-down"
+                            style="font-size: 8px;"></i></a>
+                    <div class="peapoy-dropdown-content">
+                        <a href="index.html">HOME 1</a>
+                    </div>
+                </div>
+                <a href="#products-selection">PRODUCT</a>
+                <a href="#services-collections">SERVICE</a>
+                <a href="#pricing-investment">PRICING</a>
+                <a href="#about-various">ABOUT US</a>
+                <a href="#login-section">LOGIN</a>
+                <a href="#contact-section">CONTACT US</a>
+            </nav>
+            <div class="peapoy-nav-icons">
+                <div class="peapoy-icon-btn" onclick="window.location.href='home2-404.html'"><i
+                        class="fa-solid fa-magnifying-glass"></i></div>
+                <div class="peapoy-icon-btn" onclick="window.location.href='home2-404.html'"><i
+                        class="fa-regular fa-user"></i></div>
+                <div class="peapoy-icon-btn" id="cart-open-btn">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="peapoy-cart-badge" id="header-cart-count">2</span>
+                </div>
+                <!-- Mobile Toggle -->
+                <div class="peapoy-mobile-toggle" id="peapoy-mobile-toggle">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="peapoy-mobile-menu" id="peapoy-mobile-menu">
+        <div class="mobile-menu-header">
+            <a href="./home2.html" class="peapoy-logo-box">
+                <img src="assets/logo.webp" alt="Stackly" style="height: 35px; filter: brightness(0) invert(1);">
+            </a>
+            <div class="mobile-menu-close" id="mobile-menu-close">
+                <i class="fa-solid fa-xmark"></i>
+            </div>
+        </div>
+        <div class="mobile-menu-body">
+            <div class="mobile-nav-item">
+                <div class="mobile-dropdown-trigger">HOME <i class="fa-solid fa-chevron-down"></i></div>
+                <div class="mobile-dropdown-links">
+                    <a href="index.html">HOME 1</a>
+                    <a href="home2.html">HOME 2</a>
+                </div>
+            </div>
+            <a href="#products-selection" class="mobile-nav-link">PRODUCT</a>
+            <a href="#services-collections" class="mobile-nav-link">SERVICE</a>
+            <a href="#pricing-investment" class="mobile-nav-link">PRICING</a>
+            <a href="#about-various" class="mobile-nav-link">ABOUT US</a>
+            <a href="#login-section" class="mobile-nav-link">LOGIN</a>
+            <a href="#contact-section" class="mobile-nav-link">CONTACT US</a>
+        </div>
+    </div>
+
+    <!-- Peapoy Refined Dual-Card Hero -->
+    <section class="peapoy-hero">
+        <div class="peapoy-hero-grid">
+
+            <!-- Left Card: Image & Dots -->
+            <div class="peapoy-card-left">
+                <img src="assets/Tea-Boy-Demo-4-Slider-Image-2.webp" alt="Wooden Chair" class="peapoy-main-img">
+                <div class="peapoy-slider-dots">
+                    <span class="peapoy-dot active"></span>
+                    <span class="peapoy-dot"></span>
+                    <span class="peapoy-dot"></span>
+                </div>
+            </div>
+
+            <!-- Right Card: Content & Badge -->
+            <div class="peapoy-card-right">
+                <!-- Premium Badge -->
+                <div class="peapoy-badge-box">
+                    <img src="assets/Tea-Boy-Badge-no-1.webp" alt="Premium Product">
+                </div>
+
+                <div class="peapoy-hero-content">
+                    <span id="hero-subheading" class="peapoy-subheading">BUDGET FRIENDLY</span>
+                    <h1 id="hero-heading" class="peapoy-heading">Unbeatable Selections &amp; Unmatched Quality</h1>
+                    <p id="hero-description" class="peapoy-description">
+                        Yorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                        laboris.
+                    </p>
+
+                    <div class="peapoy-stats">
+                        <div class="peapoy-stat-item">
+                            <span id="hero-stat-1-val" class="val">10M</span>
+                            <span id="hero-stat-1-label" class="label">Products Sold</span>
+                        </div>
+                        <div class="peapoy-stat-item">
+                            <span id="hero-stat-2-val" class="val">35+</span>
+                            <span id="hero-stat-2-label" class="label">Years Service</span>
+                        </div>
+                        <div class="peapoy-stat-item">
+                            <span id="hero-stat-3-val" class="val">2K</span>
+                            <span id="hero-stat-3-label" class="label">Outlets Worldwide</span>
+                        </div>
+                    </div>
+
+                    <div class="peapoy-ctas">
+                        <a href="home2-404.html" class="peapoy-btn peapoy-btn-primary">
+                            Learn More
+                            <div class="circle-icon"><i class="fa-solid fa-arrow-right"></i></div>
+                        </a>
+                        <a href="home2-404.html" class="peapoy-btn peapoy-btn-secondary">
+                            View All Collections
+                            <div class="circle-icon"><i class="fa-solid fa-arrow-right"></i></div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 1.5 Premium Curated Grid (Skew Animation) -->
+    <section id="products-selection" class="h2-premium-products">
+        <div class="container">
+            <div class="h2-section-header h2-reveal">
+                <span style="color: var(--luxury-gold); letter-spacing: 5px;">THE SELECTION</span>
+                <h2 class="playfair">Signature Masterpieces</h2>
+                <p style="color: var(--luxury-text-muted);">Crafted for those who appreciate the extraordinary.</p>
+            </div>
+
+            <div class="h2-premium-grid">
+                <!-- Product 1 -->
+                <div class="h2-skew-card h2-reveal">
+                    <div class="imgBox">
+                        <img src="assets/66f2a79ad6f4de59433718a6_banner-chair-new.webp" alt="Velvet Armchair">
+                    </div>
+                    <div class="contentBox">
+                        <h3>Aurelius Chair</h3>
+                        <h2 class="price">₹12,499</h2>
+                        <a href="home2-404.html" class="buy">Buy Now</a>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="h2-skew-card h2-reveal">
+                    <div class="imgBox">
+                        <img src="assets/Teapoy-Counter-Img.webp" alt="Coffee Table">
+                    </div>
+                    <div class="contentBox">
+                        <h3>Nordic Teapoy</h3>
+                        <h2 class="price">₹8,890</h2>
+                        <a href="home2-404.html" class="buy">Buy Now</a>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="h2-skew-card h2-reveal">
+                    <div class="imgBox">
+                        <img src="assets/pexels-artbovich-6480202.webp" alt="Living Room Set">
+                    </div>
+                    <div class="contentBox">
+                        <h3>Vogue Lounge</h3>
+                        <h2 class="price">₹45,000</h2>
+                        <a href="home2-404.html" class="buy">Buy Now</a>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="h2-skew-card h2-reveal">
+                    <div class="imgBox">
+                        <img src="assets/pexels-pixelpainter-11673010.webp" alt="Modern Sofa">
+                    </div>
+                    <div class="contentBox">
+                        <h3>Azure Sofa</h3>
+                        <h2 class="price">₹32,200</h2>
+                        <a href="home2-404.html" class="buy">Buy Now</a>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="h2-skew-card h2-reveal">
+                    <div class="imgBox">
+                        <img src="assets/Teapoy-Counter-Img (1).webp" alt="Teapoy">
+                    </div>
+                    <div class="contentBox">
+                        <h3>Marble Teapoy</h3>
+                        <h2 class="price">₹15,400</h2>
+                        <a href="home2-404.html" class="buy">Buy Now</a>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="h2-skew-card h2-reveal">
+                    <div class="imgBox">
+                        <img src="assets/pexels-kseniachernaya-11112750.webp" alt="Decor">
+                    </div>
+                    <div class="contentBox">
+                        <h3>Lunar Lamp</h3>
+                        <h2 class="price">₹4,500</h2>
+                        <a href="home2-404.html" class="buy">Buy Now</a>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="h2-skew-card h2-reveal">
+                    <div class="imgBox">
+                        <img src="assets/pexels-blankspace-2647714.webp" alt="Shelving">
+                    </div>
+                    <div class="contentBox">
+                        <h3>Infinite Shelf</h3>
+                        <h2 class="price">₹18,900</h2>
+                        <a href="home2-404.html" class="buy">Buy Now</a>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="h2-skew-card h2-reveal">
+                    <div class="imgBox">
+                        <img src="assets/pexels-hngstrm-3556225.webp" alt="Dining">
+                    </div>
+                    <div class="contentBox">
+                        <h3>Heritage Table</h3>
+                        <h2 class="price">₹28,500</h2>
+                        <a href="home2-404.html" class="buy">Buy Now</a>
+                    </div>
+                </div>
+
+                <!-- Product 9 -->
+                <div class="h2-skew-card h2-reveal">
+                    <div class="imgBox">
+                        <img src="assets/pexels-athena-2180883.webp" alt="Bedding">
+                    </div>
+                    <div class="contentBox">
+                        <h3>Silk Canopy</h3>
+                        <h2 class="price">₹52,000</h2>
+                        <a href="home2-404.html" class="buy">Buy Now</a>
+                    </div>
+                </div>
+
+                <!-- Product 10 -->
+                <div class="h2-skew-card h2-reveal">
+                    <div class="imgBox">
+                        <img src="assets/pexels-andrew-3275581.webp" alt="Outdoor">
+                    </div>
+                    <div class="contentBox">
+                        <h3>Patio Lounge</h3>
+                        <h2 class="price">₹21,000</h2>
+                        <a href="home2-404.html" class="buy">Buy Now</a>
+                    </div>
+                </div>
+
+                <!-- Product 11 -->
+                <div class="h2-skew-card h2-reveal">
+                    <div class="imgBox">
+                        <img src="assets/pexels-aju-bee-325140257-28287252.webp" alt="Living">
+                    </div>
+                    <div class="contentBox">
+                        <h3>Eclipse Chair</h3>
+                        <h2 class="price">₹9,999</h2>
+                        <a href="home2-404.html" class="buy">Buy Now</a>
+                    </div>
+                </div>
+
+                <!-- Product 12 -->
+                <div class="h2-skew-card h2-reveal">
+                    <div class="imgBox">
+                        <img src="assets/luxury-modern-living-room-with-rustic-elegance-generated-by-ai.webp" alt="Set">
+                    </div>
+                    <div class="contentBox">
+                        <h3>Elite Suite</h3>
+                        <h2 class="price">₹85,000</h2>
+                        <a href="home2-404.html" class="buy">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Indoor Section (Masonry Style) -->
+    <section class="h2-indoor">
+        <div class="container">
+            <div class="h2-section-header h2-reveal">
+                <span class="tag">COLLECTIONS</span>
+                <h2 class="playfair">The Indoor Sanctuary</h2>
+            </div>
+            <div class="h2-indoor-grid h2-stagger-reveal">
+                <div class="h2-indoor-item h2-item-1">
+                    <img src="assets/luxury-modern-living-room-with-rustic-elegance-generated-by-ai.webp" alt="Indoor">
+                    <div class="h2-item-overlay">
+                        <h3 class="playfair">Living Room</h3>
+                        <p>Comfort meets sophistication.</p>
+                    </div>
+                </div>
+                <div class="h2-indoor-item h2-item-2">
+                    <img src="assets/Teapoy-Counter-Img.webp" alt="Indoor">
+                    <div class="h2-item-overlay">
+                        <h3 class="playfair">The Lounge</h3>
+                        <p>Perfect for intimate evenings.</p>
+                    </div>
+                </div>
+                <div class="h2-indoor-item h2-item-3">
+                    <img src="assets/66f2a79ad6f4de59433718a6_banner-chair-new.webp" alt="Indoor">
+                    <div class="h2-item-overlay">
+                        <h3 class="playfair">Dining Sets</h3>
+                        <p>Elegant spaces for shared moments.</p>
+                    </div>
+                </div>
+                <div class="h2-indoor-item h2-item-4">
+                    <img src="assets/pexels-pixelpainter-11673010.webp" alt="Indoor">
+                    <div class="h2-item-overlay">
+                        <h3 class="playfair">Accessories</h3>
+                        <p>The final touch of luxury.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Outdoor Oasis (Parallax Section) -->
+    <section class="h2-outdoor" style="background-image: url('assets/pexels-andrew-3275581.webp');">
+        <div class="h2-outdoor-card h2-reveal">
+            <span style="color: var(--luxury-gold);">AL FRESCO</span>
+            <h2 class="playfair" style="font-size: 42px; margin: 20px 0;">Outdoor <br> Elegance</h2>
+            <p style="color: var(--luxury-text-muted); margin-bottom: 30px;">
+                Extend your living space beyond the walls. Our outdoor collection combines durability with breathtaking
+                design.
+            </p>
+            <button class="btn-gold" onclick="window.location.href='home2-404.html'">SEE ALL OUTDOOR</button>
+        </div>
+    </section>
+
+    <!-- 4. Don't Miss Out (Marquee Banner) -->
+    <section
+        style="padding: 100px 0; background: var(--luxury-gold); color: #000; overflow: hidden; position: relative;">
+        <div
+            style="font-family: 'Playfair Display'; font-weight: 700; font-size: 15vh; opacity: 0.1; white-space: nowrap; position: absolute; left: 0; top: 50%; transform: translateY(-50%); letter-spacing: 20px;">
+            DON'T MISS OUT • LIMITLESS DESIGN • PURE LUXURY • DON'T MISS OUT
+        </div>
+        <div class="container" style="position: relative; z-index: 1; text-align: center;">
+            <h2 class="playfair" style="font-size: 48px; margin-bottom: 20px;">Exclusive First Access</h2>
+            <p style="font-size: 18px; margin-bottom: 40px; font-weight: 500;">Join our inner circle for privileged
+                updates and early releases.</p>
+            <button class="btn-gold" onclick="window.location.href='home2-404.html'"
+                style="background: #000; color: #fff;">JOIN THE WAITLIST</button>
+        </div>
+    </section>
+
+    <!-- 5. Curated Products (Luxury Grid) -->
+    <section class="h2-products">
+        <div class="container">
+            <div class="h2-section-header h2-reveal">
+                <h2 class="playfair">Masterpiece Series</h2>
+                <p style="color: var(--luxury-text-muted);">Hand-selected by our senior design consultants.</p>
+            </div>
+            <div class="h2-product-grid h2-stagger-reveal">
+                <!-- Item 1 -->
+                <div class="h2-product-card">
+                    <div class="h2-product-img">
+                        <img src="assets/66f2a79ad6f4de59433718a6_banner-chair-new.webp" alt="Product">
+                    </div>
+                    <div style="text-align: center;">
+                        <h3 class="playfair">The Aurelius Chair</h3>
+                        <p style="color: var(--luxury-gold); margin: 10px 0; font-weight: 700;">₹ 12,500</p>
+                        <button class="btn-luxury-outline"
+                            onclick="window.addToCart({title: 'The Aurelius Chair', price: '12500', image: 'assets/66f2a79ad6f4de59433718a6_banner-chair-new.webp', quantity: 1, variant: 'Standard'})"
+                            style="padding: 10px 20px; font-size: 12px;">ADD TO
+                            COLLECTION</button>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="h2-product-card">
+                    <div class="h2-product-img">
+                        <img src="assets/Teapoy-Counter-Img (1).webp" alt="Product">
+                    </div>
+                    <div style="text-align: center;">
+                        <h3 class="playfair">Marble Teapoy</h3>
+                        <p style="color: var(--luxury-gold); margin: 10px 0; font-weight: 700;">₹ 8,900</p>
+                        <button class="btn-luxury-outline"
+                            onclick="window.addToCart({title: 'Marble Teapoy', price: '8900', image: 'assets/Teapoy-Counter-Img (1).webp', quantity: 1, variant: 'Standard'})"
+                            style="padding: 10px 20px; font-size: 12px;">ADD TO
+                            COLLECTION</button>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="h2-product-card">
+                    <div class="h2-product-img">
+                        <img src="assets/pexels-artbovich-6480202.webp" alt="Product">
+                    </div>
+                    <div style="text-align: center;">
+                        <h3 class="playfair">Vogue Sofa</h3>
+                        <p style="color: var(--luxury-gold); margin: 10px 0; font-weight: 700;">₹ 45,000</p>
+                        <button class="btn-luxury-outline"
+                            onclick="window.addToCart({title: 'Vogue Sofa', price: '45000', image: 'assets/pexels-artbovich-6480202.webp', quantity: 1, variant: 'Standard'})"
+                            style="padding: 10px 20px; font-size: 12px;">ADD TO
+                            COLLECTION</button>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="h2-product-card">
+                    <div class="h2-product-img">
+                        <img src="assets/pexels-kseniachernaya-11112750.webp" alt="Product">
+                    </div>
+                    <div style="text-align: center;">
+                        <h3 class="playfair">Minimalist Lamp</h3>
+                        <p style="color: var(--luxury-gold); margin: 10px 0; font-weight: 700;">₹ 3,200</p>
+                        <button class="btn-luxury-outline"
+                            onclick="window.addToCart({title: 'Minimalist Lamp', price: '3200', image: 'assets/pexels-kseniachernaya-11112750.webp', quantity: 1, variant: 'Standard'})"
+                            style="padding: 10px 20px; font-size: 12px;">ADD TO
+                            COLLECTION</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5.5 Investment Tiers (Pricing Section) -->
+    <section id="pricing-investment" class="h2-pricing">
+        <div class="container">
+            <div class="h2-section-header h2-reveal">
+                <span class="tag" style="color: var(--luxury-gold); letter-spacing: 5px;">INVESTMENT</span>
+                <h2 class="playfair">Curated Tier Collections</h2>
+                <p style="color: var(--luxury-text-muted);">Secure your legacy with our exclusive acquisition tiers.</p>
+            </div>
+
+            <div class="h2-pricing-grid h2-stagger-reveal">
+                <!-- Tier 1 -->
+                <div class="h2-price-card">
+                    <div class="h2-price-icon">
+                        <img src="assets/66f2a79ad6f4de59433718a6_banner-chair-new.webp" alt="Essential">
+                    </div>
+                    <h3>Bespoke Essential</h3>
+                    <div class="h2-price-val">₹ 1.5L <small>/ Starts</small></div>
+                    <ul class="h2-price-features">
+                        <li>Signature Masterpiece Access</li>
+                        <li>Personal Design Consultant</li>
+                        <li>Standard White-Glove Delivery</li>
+                        <li>2-Year Structural Warranty</li>
+                    </ul>
+                    <button class="btn-luxury-outline" onclick="window.location.href='home2-404.html'">SELECT
+                        TIER</button>
+                </div>
+
+                <!-- Tier 2 (Featured) -->
+                <div class="h2-price-card featured-card">
+                    <div class="h2-price-icon">
+                        <img src="assets/pexels-artbovich-6480202.webp" alt="Signature">
+                    </div>
+                    <h3>Signature Ensemble</h3>
+                    <div class="h2-price-val">₹ 4.8L <small>/ Starts</small></div>
+                    <ul class="h2-price-features">
+                        <li>Full Room Curation Set</li>
+                        <li>VIP Bespoke Consulting</li>
+                        <li>Priority Atelier Logistics</li>
+                        <li>Lifetime Artisanal Support</li>
+                    </ul>
+                    <button class="btn-gold" onclick="window.location.href='home2-404.html'">MOST PREFERRED</button>
+                </div>
+
+                <!-- Tier 3 -->
+                <div class="h2-price-card">
+                    <div class="h2-price-icon">
+                        <img src="assets/luxury-modern-living-room-with-rustic-elegance-generated-by-ai.webp"
+                            alt="Estate">
+                    </div>
+                    <h3>Private Estate</h3>
+                    <div class="h2-price-val">₹ 12L <small>/ Starts</small></div>
+                    <ul class="h2-price-features">
+                        <li>Full Home Transformation</li>
+                        <li>Lead Architect Supervision</li>
+                        <li>International Concierge</li>
+                        <li>Exclusive First-Access rights</li>
+                    </ul>
+                    <button class="btn-luxury-outline" onclick="window.location.href='home2-404.html'">ENQUIRE
+                        NOW</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Collections & Marquee Section (Services) -->
+    <section id="services-collections" class="h2-collections">
+        <div class="container">
+            <div class="h2-collections-grid">
+
+                <!-- Left: Intro (About) -->
+                <div id="about-various" class="h2-coll-intro h2-reveal">
+                    <span class="sub">VARIOUS &amp; STYLE</span>
+                    <h2 class="playfair">Expert Services</h2>
+                    <p>
+                        We offer a comprehensive suite of interior services, from bespoke furniture design to full-scale
+                        spatial planning. Our team ensures that every element of your home reflects your personal
+                        narrative and lifestyle.
+                    </p>
+                    <a href="home2-404.html" class="peapoy-btn peapoy-btn-primary" style="width: fit-content;">
+                        LEARN MORE
+                        <div class="circle-icon"><i class="fa-solid fa-arrow-right"></i></div>
+                    </a>
+                </div>
+
+                <!-- Right: Main Area (Landscape Feature + Products) -->
+                <div class="h2-coll-main-area h2-reveal">
+                    <!-- Landscape Feature -->
+                    <div class="h2-coll-feature">
+                        <img src="assets/Teapoy-Counter-Img.webp" alt="Interior Collection">
+                        <div class="h2-floating-badges">
+                            <div class="h2-cat-badge"><i class="fa-solid fa-fire"></i> Kitchen</div>
+                            <div class="h2-cat-badge"><i class="fa-solid fa-couch"></i> Living Room</div>
+                            <div class="h2-cat-badge"><i class="fa-solid fa-bed"></i> Bed Room</div>
+                            <div class="h2-cat-badge"><i class="fa-solid fa-briefcase"></i> Office Room</div>
+                        </div>
+                    </div>
+
+                    <!-- Services (Horizontal Row) -->
+                    <div class="h2-coll-products h2-stagger-reveal">
+                        <!-- Service Card 1 -->
+                        <div class="h2-coll-card">
+                            <span class="h2-on-sale" style="background: var(--luxury-gold);">EXCLUSIVE</span>
+                            <div class="h2-coll-card-img">
+                                <img src="assets/pexels-kseniachernaya-11112750.webp" alt="Spatial Design">
+                                <div class="h2-hover-icons">
+                                    <div class="h2-icon-btn"><i class="fa-solid fa-compass-drafting"></i></div>
+                                    <div class="h2-icon-btn"><i class="fa-solid fa-pencil"></i></div>
+                                    <div class="h2-icon-btn"><i class="fa-solid fa-magnifying-glass"></i></div>
+                                </div>
+                                <a href="home2-404.html" class="h2-select-link">BOOK CONSULTATION</a>
+                            </div>
+                            <div class="h2-coll-footer">
+                                <span class="cat">INTERIOR PLANNING</span>
+                                <h3>Spatial Design Atelier</h3>
+                                <div class="price">
+                                    <span class="new">Personalized Layouts</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Service Card 2 -->
+                        <div class="h2-coll-card">
+                            <span class="h2-on-sale" style="background: var(--luxury-gold);">BESPOKE</span>
+                            <div class="h2-coll-card-img">
+                                <img src="assets/Teapoy-Counter-Img (1).webp" alt="Consulting">
+                                <div class="h2-hover-icons">
+                                    <div class="h2-icon-btn"><i class="fa-solid fa-gem"></i></div>
+                                    <div class="h2-icon-btn"><i class="fa-solid fa-palette"></i></div>
+                                    <div class="h2-icon-btn"><i class="fa-solid fa-magnifying-glass"></i></div>
+                                </div>
+                                <a href="home2-404.html" class="h2-select-link">ENQUIRE NOW</a>
+                            </div>
+                            <div class="h2-coll-footer">
+                                <span class="cat">CURATED FINISHING</span>
+                                <h3>Bespoke Consulting</h3>
+                                <div class="price">
+                                    <span class="new">Material Selection</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Scrolling Marquee -->
+    <div class="h2-marquee-strip">
+        <div class="h2-marquee-content">
+            <!-- Repeat for seamless loop -->
+            <div class="h2-marquee-item">
+                <span>Diverse Range Of Furniture's.</span> <i class="fa-solid fa-leaf"></i>
+                <span>Comfort And High Functionality.</span> <i class="fa-solid fa-gem"></i>
+                <span>Tailored Furniture For Specific Needs.</span> <i class="fa-solid fa-star"></i>
+            </div>
+            <div class="h2-marquee-item">
+                <span>Diverse Range Of Furniture's.</span> <i class="fa-solid fa-leaf"></i>
+                <span>Comfort And High Functionality.</span> <i class="fa-solid fa-gem"></i>
+                <span>Tailored Furniture For Specific Needs.</span> <i class="fa-solid fa-star"></i>
+            </div>
+            <div class="h2-marquee-item">
+                <span>Diverse Range Of Furniture's.</span> <i class="fa-solid fa-leaf"></i>
+                <span>Comfort And High Functionality.</span> <i class="fa-solid fa-gem"></i>
+                <span>Tailored Furniture For Specific Needs.</span> <i class="fa-solid fa-star"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- 7. Executive Atelier (Workspace Redefined) -->
+    <section class="h2-atelier">
+        <div class="container">
+            <div class="h2-atelier-grid h2-reveal">
+
+                <div class="h2-atelier-content">
+                    <span class="tag"
+                        style="color: var(--luxury-gold); letter-spacing: 5px; font-weight: 700; font-size: 13px;">WORKSPACE
+                        REDEFINED</span>
+                    <h2 class="playfair" style="font-size: clamp(38px, 5vw, 56px); line-height: 1.1; margin: 25px 0;">
+                        The Executive Atelier</h2>
+                    <p style="color: var(--luxury-text-muted); font-size: 17px; line-height: 1.8;">
+                        Beyond the desk lies a sanctuary of focus. We curate environments where ergonomic precision
+                        meets aesthetic soul, empowering the visionary mind.
+                    </p>
+
+                    <div class="h2-atelier-features">
+                        <div class="h2-feature-card">
+                            <h4>Acoustic Harmony</h4>
+                            <p>Surface textures engineered to minimize resonance and maximize concentration.</p>
+                        </div>
+                        <div class="h2-feature-card">
+                            <h4>Intelligent Posture</h4>
+                            <p>Adaptive support systems that respond to your movement in real-time.</p>
+                        </div>
+                        <div class="h2-feature-card">
+                            <h4>Seamless Integration</h4>
+                            <p>Hidden connectivity and cable management for a distraction-free expanse.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="h2-atelier-visual">
+                    <img src="assets/luxury-modern-living-room-with-rustic-elegance-generated-by-ai.webp"
+                        alt="Executive Workspace">
+
+                    <!-- Hotspot 1 -->
+                    <div class="h2-hotspot spot-1">
+                        <div class="h2-hotspot-trigger"></div>
+                        <div class="h2-hotspot-card">
+                            <h4>ZENITH DESK</h4>
+                            <p>Solid walnut top with hand-stitched leather inlays for a tactile command center.</p>
+                        </div>
+                    </div>
+
+                    <!-- Hotspot 2 -->
+                    <div class="h2-hotspot spot-2">
+                        <div class="h2-hotspot-trigger"></div>
+                        <div class="h2-hotspot-card">
+                            <h4>APEX LOUNGE</h4>
+                            <p>Ergonomic ventilation and multi-axial support for extended brilliance.</p>
+                        </div>
+                    </div>
+
+                    <!-- Hotspot 3 -->
+                    <div class="h2-hotspot spot-3">
+                        <div class="h2-hotspot-trigger"></div>
+                        <div class="h2-hotspot-card">
+                            <h4>LUMINA AXIS</h4>
+                            <p>Ambient intelligent lighting that mimics natural circadian rhythms.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. The Member Lounge (Login - Sliding Form) -->
+    <section id="login-section" class="h2-auth">
+        <div class="user_options-container h2-reveal">
+            <div class="user_options-text">
+                <div class="user_options-unregistered">
+                    <h2 class="user_unregistered-title">New to Stackly?</h2>
+                    <p class="user_unregistered-text">Join our community of design enthusiasts and start building your
+                        dream home today.</p>
+                    <button class="user_unregistered-signup" id="signup-button">Sign Up</button>
+                </div>
+
+                <div class="user_options-registered">
+                    <h2 class="user_registered-title">Welcome Back!</h2>
+                    <p class="user_registered-text">Already have an account? Sign in to manage your orders and projects.
+                    </p>
+                    <button class="user_registered-login" id="login-button">Login</button>
+                </div>
+            </div>
+
+            <div class="user_options-forms" id="user_options-forms">
+                <!-- Login Form -->
+                <div class="user_forms-login">
+                    <h2 class="forms_title">Login</h2>
+                    <form class="forms_form" id="h2-login-form">
+                        <div class="forms_field">
+                            <input type="email" placeholder="Email Address" class="forms_field-input" id="login-email"
+                                required />
+                        </div>
+                        <div class="forms_field">
+                            <input type="password" placeholder="Password" class="forms_field-input" id="login-password"
+                                required />
+                        </div>
+                        <div class="forms_buttons">
+                            <a href="home2-404.html" class="forms_buttons-forgot">Forgot password?</a>
+                            <button type="button" class="forms_buttons-action" onclick="validateAuth('login')">Sign
+                                In</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Sign Up Form -->
+                <div class="user_forms-signup">
+                    <h2 class="forms_title">Sign Up</h2>
+                    <form class="forms_form" id="h2-signup-form">
+                        <div class="forms_field">
+                            <input type="text" placeholder="Full Name" class="forms_field-input" id="signup-name"
+                                required />
+                        </div>
+                        <div class="forms_field">
+                            <input type="email" placeholder="Email Address" class="forms_field-input" id="signup-email"
+                                required />
+                        </div>
+                        <div class="forms_field">
+                            <input type="password" placeholder="Create Password" class="forms_field-input"
+                                id="signup-password" required />
+                        </div>
+                        <div class="forms_buttons" style="justify-content: flex-end;">
+                            <button type="button" class="forms_buttons-action" onclick="validateAuth('signup')">Create
+                                Account</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. The Atelier Studio (Redesigned Contact) -->
+    <section class="h2-atelier-studio">
+        <div class="container">
+            <div class="h2-atelier-studio-grid h2-reveal">
+
+                <div class="h2-studio-info">
+                    <div class="h2-studio-visual">
+                        <img src="assets/pexels-rachel-claire-5865155.webp" alt="Atelier Studio">
+                        <div class="h2-studio-overlay">
+                            <span class="h2-studio-tag">IMMERSIVE EXPERIENCE</span>
+                            <h2 class="playfair" style="font-size: clamp(32px, 4vw, 48px); line-height: 1.1;">Visit The
+                                <br> Atelier Studio
+                            </h2>
+                        </div>
+                    </div>
+
+                    <div class="h2-studio-features">
+                        <div class="h2-studio-feature">
+                            <h5>Bespoke Consulting</h5>
+                            <p>One-on-one sessions with our lead designers to realize your vision.</p>
+                        </div>
+                        <div class="h2-studio-feature">
+                            <h5>Material Library</h5>
+                            <p>Explore our exclusive collection of hand-sourced leathers, woods, and stones.</p>
+                        </div>
+                        <div class="h2-studio-feature">
+                            <h5>Artisanal Craft</h5>
+                            <p>Witness live demonstrations of traditional joinery and finishing techniques.</p>
+                        </div>
+                        <div class="h2-studio-feature">
+                            <h5>Private Viewings</h5>
+                            <p>Schedule an after-hours walkthrough of our upcoming collection.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="contact-section" class="h2-studio-contact">
+                    <div class="h2-luxury-form">
+                        <span class="tag"
+                            style="color: var(--luxury-gold); letter-spacing: 5px; font-weight: 700; font-size: 11px; display: block; margin-bottom: 30px;">INQUIRY
+                            ATELIER</span>
+                        <h3 class="playfair" style="font-size: 32px; margin-bottom: 40px;">Begin Your Journey</h3>
+
+                        <form id="h2-contact-form">
+                            <div class="h2-form-group">
+                                <input type="text" class="h2-form-input" id="contact-name" placeholder=" " required>
+                                <label class="h2-form-label">Full Name</label>
+                            </div>
+                            <div class="h2-form-group">
+                                <input type="email" class="h2-form-input" id="contact-email" placeholder=" " required>
+                                <label class="h2-form-label">Email Address</label>
+                            </div>
+                            <div class="h2-form-group">
+                                <textarea class="h2-form-input" id="contact-message" style="height: 100px;"
+                                    placeholder=" " required></textarea>
+                                <label class="h2-form-label">Your Project Narrative</label>
+                            </div>
+
+                            <button type="button" class="btn-gold" onclick="validateContact()"
+                                style="width: 100%; justify-content: center; margin-top: 20px;">
+                                REQUEST CONSULTATION <i class="fa-solid fa-paper-plane"
+                                    style="margin-left: 10px; font-size: 12px;"></i>
+                            </button>
+                        </form>
+
+                        <div
+                            style="margin-top: 50px; border-top: 1px solid rgba(212, 175, 55, 0.1); padding-top: 30px; display: grid; gap: 20px;">
+                            <div>
+                                <h6
+                                    style="color: var(--luxury-gold); letter-spacing: 2px; font-size: 10px; margin-bottom: 5px;">
+                                    MUMBAI FLAGSHIP</h6>
+                                <p style="font-size: 13px; color: var(--luxury-text-muted);">12 Luxury Way, South Bombay
+                                    | +91 999 000 1111</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Luxury Footer -->
+    <footer style="padding: 100px 0 50px; background: #000; border-top: 1px solid var(--luxury-border);">
+        <div class="container">
+            <div class="h2-footer-grid"
+                style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; margin-bottom: 60px;">
+                <div>
+                    <a href="./home2.html"><img src="assets/logo.webp" alt="Stackly"
+                            style="height: 50px; filter: brightness(0) invert(1); margin-bottom:30px;"></a>
+                    <p style="color: var(--luxury-text-muted); font-size: 14px; max-width: 300px;">Crafting the world's
+                        most luxurious interior experiences since 1984. Minimalist design. Limitless living.</p>
+                </div>
+                <div>
+                    <h4 class="playfair" style="margin-bottom: 25px; color: var(--luxury-gold);">EXPLORE</h4>
+                    <ul style="list-style: none; font-size: 13px; line-height: 2.5;">
+                        <li><a href="#peapoy-loader"
+                                style="color: var(--luxury-text-muted); text-decoration: none;">HOME</a></li>
+                        <li><a href="#products-selection"
+                                style="color: var(--luxury-text-muted); text-decoration: none;">PRODUCT</a></li>
+                        <li><a href="#services-collections"
+                                style="color: var(--luxury-text-muted); text-decoration: none;">SERVICE</a></li>
+                        <li><a href="#pricing-investment"
+                                style="color: var(--luxury-text-muted); text-decoration: none;">PRICING</a></li>
+                        <li><a href="#about-various"
+                                style="color: var(--luxury-text-muted); text-decoration: none;">ABOUT US</a></li>
+                        <li><a href="#login-section"
+                                style="color: var(--luxury-text-muted); text-decoration: none;">LOGIN</a></li>
+                        <li><a href="#contact-section"
+                                style="color: var(--luxury-text-muted); text-decoration: none;">CONTACT US</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="playfair" style="margin-bottom: 25px; color: var(--luxury-gold);">SUPPORT</h4>
+                    <ul style="list-style: none; font-size: 13px; line-height: 2.5;">
+                        <li><a href="home2-404.html"
+                                style="color: var(--luxury-text-muted); text-decoration: none;">Concierge</a></li>
+                        <li><a href="home2-404.html"
+                                style="color: var(--luxury-text-muted); text-decoration: none;">Shipping Policy</a></li>
+                        <li><a href="home2-404.html"
+                                style="color: var(--luxury-text-muted); text-decoration: none;">Sustainability</a></li>
+                        <li><a href="home2-404.html"
+                                style="color: var(--luxury-text-muted); text-decoration: none;">FAQs</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="playfair" style="margin-bottom: 25px; color: var(--luxury-gold);">NEWSLETTER</h4>
+                    <p style="font-size: 12px; color: var(--luxury-text-muted); margin-bottom: 20px;">Subscribe to
+                        receive exclusive collection updates.</p>
+                    <div class="h2-newsletter-container">
+                        <div class="h2-newsletter-wrap" id="h2-newsletter-wrap">
+                            <input type="email" id="h2-newsletter-input" placeholder="Email Address" required>
+                            <button onclick="validateNewsletter()" class="newsletter-submit">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                        <p id="newsletter-error" class="newsletter-error-msg"></p>
+                    </div>
+                </div>
+            </div>
+            <div
+                style="border-top: 1px solid rgba(255,255,255,0.05); padding-top: 40px; display: flex; justify-content: space-between; align-items: center; color: var(--luxury-text-muted); font-size: 12px;">
+                <p>&copy; 2024 STACKLY FURNITURE. ALL RIGHTS RESERVED.</p>
+                <div style="display: flex; gap: 30px;">
+                    <a href="home2-404.html" style="color: inherit; text-decoration: none;"><i
+                            class="fa-brands fa-instagram"></i></a>
+                    <a href="home2-404.html" style="color: inherit; text-decoration: none;"><i
+                            class="fa-brands fa-pinterest"></i></a>
+                    <a href="home2-404.html" style="color: inherit; text-decoration: none;"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script for Home 2 -->
+    <script src="script.js"></script>
+    <script>
+        // Specific logic for Home 2 animations
+        document.addEventListener('DOMContentLoaded', () => {
+            // Mouse Parallax for Hero
+            const parallaxImg = document.getElementById('h2-parallax-img');
+            if (parallaxImg && window.innerWidth > 992) {
+                document.addEventListener('mousemove', (e) => {
+                    const moveX = (e.clientX - window.innerWidth / 2) / 40;
+                    const moveY = (e.clientY - window.innerHeight / 2) / 40;
+                    parallaxImg.style.transform = `scale(1.1) translate(${-moveX}px, ${-moveY}px)`;
+                });
+            }
+
+            // Simple reveal observer
+            const h2Reveals = document.querySelectorAll('.h2-reveal, .h2-stagger-reveal');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            h2Reveals.forEach(el => observer.observe(el));
+        });
+    </script>
+    <script>
+        // Hero Slider Logic
+        const sliderData = [
+            {
+                img: 'assets/Tea-Boy-Demo-4-Slider-Image-2.webp',
+                subheading: 'BUDGET FRIENDLY',
+                heading: 'Unbeatable Selections & Unmatched Quality',
+                description: 'Yorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.',
+                stats: [
+                    { val: '10M', label: 'Products Sold' },
+                    { val: '35+', label: 'Years Service' },
+                    { val: '2K', label: 'Outlets Worldwide' }
+                ]
+            },
+            {
+                img: 'assets/shop-9-02.webp',
+                subheading: 'LUXURY COMFORT',
+                heading: 'Crafted for Comfort, Designed for Elegance',
+                description: 'Experience the perfect blend of ergonomic design and premium materials. Our latest collection is built to elevate your living space with timeless style.',
+                stats: [
+                    { val: '5M', label: 'Happy Clients' },
+                    { val: '50+', label: 'Design Awards' },
+                    { val: '1K', label: 'Custom Designs' }
+                ]
+            },
+            {
+                img: 'assets/Home-3-Section-3.webp',
+                subheading: 'MODERN LIVING',
+                heading: 'Timeless Pieces for Your Forever Home',
+                description: 'Discover furniture that tells a story. From handcrafted wooden tables to contemporary minimalist sofas, we bring your vision to life with precision.',
+                stats: [
+                    { val: '15', label: 'Global Studios' },
+                    { val: '100%', label: 'Sustainable' },
+                    { val: '24/7', label: 'Concierge' }
+                ]
+            }
+        ];
+
+        let currentSlide = 0;
+        const dots = document.querySelectorAll('.peapoy-dot');
+        const heroImg = document.querySelector('.peapoy-main-img');
+        const subheading = document.getElementById('hero-subheading');
+        const heading = document.getElementById('hero-heading');
+        const desc = document.getElementById('hero-description');
+
+        let slideInterval = setInterval(nextSlide, 5000);
+
+        function nextSlide() {
+            let next = (currentSlide + 1) % sliderData.length;
+            updateSlide(next);
+        }
+
+        function updateSlide(index) {
+            currentSlide = index;
+            const data = sliderData[index];
+
+            // Update Dots
+            dots.forEach((dot, i) => {
+                dot.classList.toggle('active', i === index);
+            });
+
+            // Fade out
+            heroImg.style.opacity = '0';
+            document.querySelector('.peapoy-hero-content').style.opacity = '0';
+
+            setTimeout(() => {
+                // Update Content
+                heroImg.src = data.img;
+                subheading.textContent = data.subheading;
+                heading.textContent = data.heading;
+                desc.textContent = data.description;
+
+                // Update Stats
+                data.stats.forEach((stat, i) => {
+                    document.getElementById(`hero-stat-${i + 1}-val`).textContent = stat.val;
+                    document.getElementById(`hero-stat-${i + 1}-label`).textContent = stat.label;
+                });
+
+                // Fade in
+                heroImg.style.opacity = '1';
+                document.querySelector('.peapoy-hero-content').style.opacity = '1';
+            }, 300);
+        }
+
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                updateSlide(index);
+                clearInterval(slideInterval);
+                slideInterval = setInterval(nextSlide, 5000);
+            });
+        });
+
+        // Initialize first slide transition styles
+        heroImg.style.transition = 'opacity 0.4s ease';
+        document.querySelector('.peapoy-hero-content').style.transition = 'opacity 0.4s ease';
+
+        // Peapoy Loader Fade Out
+        window.onload = function () {
+            const loader = document.getElementById('peapoy-loader');
+            if (loader) {
+                loader.style.opacity = '0';
+                setTimeout(() => {
+                    loader.style.visibility = 'hidden';
+                }, 800);
+            }
+        };
+        const signupBtn = document.getElementById('signup-button'),
+            loginBtn = document.getElementById('login-button'),
+            userFormsEl = document.getElementById('user_options-forms');
+
+        if (signupBtn && loginBtn && userFormsEl) {
+            signupBtn.addEventListener('click', () => {
+                userFormsEl.classList.remove('bounceRight');
+                userFormsEl.classList.add('bounceLeft');
+            });
+
+            loginBtn.addEventListener('click', () => {
+                userFormsEl.classList.remove('bounceLeft');
+                userFormsEl.classList.add('bounceRight');
+            });
+        }
+
+        // --- Mobile Menu Toggle ---
+        const mobileToggle = document.getElementById('peapoy-mobile-toggle');
+        const mobileMenu = document.getElementById('peapoy-mobile-menu');
+        const mobileClose = document.getElementById('mobile-menu-close');
+        const mobileLinks = document.querySelectorAll('.mobile-nav-link, .mobile-dropdown-links a');
+
+        if (mobileToggle && mobileMenu && mobileClose) {
+            mobileToggle.addEventListener('click', () => {
+                mobileMenu.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            });
+
+            mobileClose.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                document.body.style.overflow = '';
+            });
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.remove('active');
+                    document.body.style.overflow = '';
+                });
+            });
+
+            // Mobile Dropdown Accordion
+            const mobileDropTrigger = document.querySelector('.mobile-dropdown-trigger');
+            if (mobileDropTrigger) {
+                mobileDropTrigger.addEventListener('click', function () {
+                    this.parentElement.classList.toggle('open');
+                });
+            }
+        }
+
+        // Newsletter Validation
+        function validateNewsletter() {
+            const input = document.getElementById('h2-newsletter-input');
+            const error = document.getElementById('newsletter-error');
+            const email = input.value.trim();
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (!email) {
+                error.textContent = "Please enter your email address.";
+                input.classList.add('error');
+                return;
+            }
+
+            if (!emailRegex.test(email)) {
+                error.textContent = "Please enter a valid email address.";
+                input.classList.add('error');
+                return;
+            }
+
+            // Success
+            error.textContent = "";
+            input.classList.remove('error');
+            window.location.href = 'home2-404.html';
+        }
+
+        // Auth Form Validation (Login/Signup)
+        function validateAuth(type) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (type === 'login') {
+                const email = document.getElementById('login-email').value.trim();
+                const pass = document.getElementById('login-password').value.trim();
+
+                if (!email || !pass) {
+                    alert("Please fill in all login details.");
+                    return;
+                }
+                if (!emailRegex.test(email)) {
+                    alert("Please enter a valid email address.");
+                    return;
+                }
+                window.location.href = 'home2-404.html';
+            } else {
+                const name = document.getElementById('signup-name').value.trim();
+                const email = document.getElementById('signup-email').value.trim();
+                const pass = document.getElementById('signup-password').value.trim();
+
+                if (!name || !email || !pass) {
+                    alert("Please fill in all sign-up details.");
+                    return;
+                }
+                if (!emailRegex.test(email)) {
+                    alert("Please enter a valid email address.");
+                    return;
+                }
+                window.location.href = 'home2-404.html';
+            }
+        }
+
+        // Contact Form Validation
+        function validateContact() {
+            const name = document.getElementById('contact-name').value.trim();
+            const email = document.getElementById('contact-email').value.trim();
+            const msg = document.getElementById('contact-message').value.trim();
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (!name || !email || !msg) {
+                alert("Please complete all fields in your project narrative.");
+                return;
+            }
+            if (!emailRegex.test(email)) {
+                alert("Please enter a valid email address.");
+                return;
+            }
+            window.location.href = 'home2-404.html';
+        }
+    </script>
+    <div class="cart-drawer-overlay" id="cart-drawer">
+        <div class="cart-drawer">
+            <div class="cart-header" style="background: var(--luxury-gold); color: #000;">
+                <h2 class="playfair">SHOPPING CART</h2>
+                <button id="cart-close" class="close-btn" style="color: #000;"><i
+                        class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="cart-body">
+                <div class="empty-cart-msg" style="padding: 100px 20px; text-align: center;">
+                    <i class="fa-solid fa-cart-shopping"
+                        style="font-size: 50px; color: var(--luxury-gold); margin-bottom: 20px;"></i>
+                    <p style="color: var(--luxury-text-muted);">No products in the collection.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

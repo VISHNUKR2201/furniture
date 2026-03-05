@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Stackly Modern Furniture</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark-theme">
+
+    <!-- Page Loader -->
+    <div id="page-loader">
+        <div class="word" id="loader-word">STACKLY...</div>
+        <div class="overlay"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-inner">
+                <div class="logo"><a href="index.html"><img src="assets/logo.webp" alt="Stackly"
+                            style="height: 60px; width: auto;"></a></div>
+                <nav class="nav-links" id="nav-menu">
+                    <button class="mobile-close-btn" id="mobile-close"><i class="fa-solid fa-xmark"></i></button>
+                    <div class="nav-dropdown">
+                        <a href="javascript:void(0)" class="dropdown-toggle">Home <i class="fa-solid fa-chevron-down"
+                                style="font-size: 10px; margin-left: 5px;"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="index.html">HOME 1</a>
+                            <a href="home2.html">HOME 2</a>
+                        </div>
+                    </div>
+                    <a href="service.html" class="active">service</a>
+                    <a href="aboutus.html">aboutus</a>
+                    <a href="Blog.html">blog</a>
+                    <a href="Contactus.html">contactus</a>
+                    <a href="Login.html">login</a>
+                    <a href="dashboard.html">dashboard</a>
+                </nav>
+                <div class="header-icons">
+                    <button class="icon-btn" onclick="window.location.href='index404.html'"><i
+                            class="fa-solid fa-magnifying-glass"></i></button>
+                    <button class="icon-btn" id="cart-open-btn">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="cart-count" id="header-cart-count">0</span>
+                    </button>
+                    <button class="icon-btn mobile-menu-toggle" id="mobile-menu-toggle">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Premium Service Hero -->
+    <section class="service-hero">
+        <div class="hero-bg-zoom" style="background-image: url('assets/home1 banner.webp');"></div>
+        <div class="hero-overlay-gradient"></div>
+        <div class="container hero-content-center">
+            <div class="hero-text-animate">
+                <span class="subheading orange">WHAT WE DO</span>
+                <h1 class="massive-title white serif">Our Premium <br>Services</h1>
+                <p class="hero-subtext">Crafting excellence through innovative design and expert craftsmanship since
+                    2009.</p>
+                <div class="scroll-indicator">
+                    <div class="mouse"></div>
+                    <span>SCROLL DOWN</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid V2 -->
+    <section class="services-v2 dark-section">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="subheading">CORE CAPABILITIES</span>
+                <h2 class="serif white main-heading">Our Specialized Expertise</h2>
+            </div>
+
+            <div class="services-grid-new">
+                <!-- Service 1 -->
+                <div class="service-card-v2 animate-on-scroll">
+                    <div class="card-icon"><i class="fa-solid fa-pencil"></i></div>
+                    <h3 class="serif white">Custom Design</h3>
+                    <p>Our experts work with you to create tailored furniture pieces that fit your unique space and
+                        style perfectly.</p>
+                    <a href="index404.html" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card-v2 animate-on-scroll">
+                    <div class="card-icon"><i class="fa-solid fa-truck"></i></div>
+                    <h3 class="serif white">Fast Delivery</h3>
+                    <p>We provide quick and safe delivery across the country, ensuring your furniture arrives in
+                        pristine condition.</p>
+                    <a href="index404.html" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card-v2 animate-on-scroll">
+                    <div class="card-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <h3 class="serif white">Expert Installation</h3>
+                    <p>Our professional team handles all the assembly and placement, so you don't have to lift a finger.
+                    </p>
+                    <a href="index404.html" class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section Redesigned -->
+    <section class="pricing-v2 dark-section">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="subheading">CHOOSE YOUR PLAN</span>
+                <h2 class="serif white main-heading">Furniture Packages</h2>
+            </div>
+
+            <div class="pricing-grid-new">
+                <!-- Basic -->
+                <div class="pricing-card animate-on-scroll">
+                    <div class="pricing-header">
+                        <h4 class="serif">Essential</h4>
+                        <div class="price">₹ 1.5Lac<span class="period">/Room</span></div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-check"></i> Core Furniture Selection</li>
+                        <li><i class="fa-solid fa-check"></i> Layout Planning</li>
+                        <li><i class="fa-solid fa-check"></i> Standard Delivery</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> Expert Consultation</li>
+                    </ul>
+                    <a href="index404.html" class="btn-outline-white">Get Started</a>
+                </div>
+
+                <!-- Premium -->
+                <div class="pricing-card featured animate-on-scroll">
+                    <div class="popular-badge">MOST POPULAR</div>
+                    <div class="pricing-header">
+                        <h4 class="serif">Residency</h4>
+                        <div class="price">₹ 4.2Lac<span class="period">/Room</span></div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-check"></i> Custom Fabric Selection</li>
+                        <li><i class="fa-solid fa-check"></i> 3D Interior Mapping</li>
+                        <li><i class="fa-solid fa-check"></i> White Glove Installation</li>
+                        <li><i class="fa-solid fa-check"></i> Expert Consultation</li>
+                    </ul>
+                    <a href="index404.html" class="btn-pill-orange">Select Plan</a>
+                </div>
+
+                <!-- Luxury -->
+                <div class="pricing-card animate-on-scroll">
+                    <div class="pricing-header">
+                        <h4 class="serif">Estate</h4>
+                        <div class="price">₹ 9.5Lac<span class="period">/Room</span></div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-check"></i> Full Custom Prototyping</li>
+                        <li><i class="fa-solid fa-check"></i> Artisan Sourcing</li>
+                        <li><i class="fa-solid fa-check"></i> Global Shipping</li>
+                        <li><i class="fa-solid fa-check"></i> Lifetime Warranty</li>
+                    </ul>
+                    <a href="index404.html" class="btn-outline-white">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Promo Redesigned -->
+    <section class="ai-promo-v2 reveal-on-scroll">
+        <div class="container">
+            <div class="ai-box-glass">
+                <div class="ai-content">
+                    <span class="subheading orange">STACKLY AI</span>
+                    <h2 class="serif white">Design Your Future Room Virtually</h2>
+                    <p>Experience our cutting-edge AI room planner. Upload a photo of your space and watch as Stackly
+                        algorithms curate the perfect layout instantly.</p>
+                    <a href="index404.html" class="btn-pill-orange">Launch AI Planner</a>
+                </div>
+                <div class="ai-visual">
+                    <img src="assets/Teapoy-Counter-Img.webp" alt="AI Planner">
+                    <div class="ai-dots"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="stats-v2 animate-on-scroll">
+        <div class="container">
+            <div class="stats-grid-new">
+                <div class="stat-item-v2">
+                    <span class="stat-number" data-target="1500">0</span>
+                    <span class="stat-label">Projects Completed</span>
+                </div>
+                <div class="stat-item-v2">
+                    <span class="stat-number" data-target="1200">0</span>
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+                <div class="stat-item-v2">
+                    <span class="stat-number" data-target="15">0</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-item-v2">
+                    <span class="stat-number" data-target="45">0</span>
+                    <span class="stat-label">Design Awards</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-v2 dark-section">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="subheading">CLIENT VOICES</span>
+                <h2 class="serif white main-heading">What Our Clients Say</h2>
+            </div>
+            <div class="testimonial-grid-new">
+                <div class="testimonial-card-v2 animate-on-scroll">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="testimonial-text">"Stackly transformed our apartment into a modern sanctuary. Their
+                        attention to detail and custom designs are truly world-class."</p>
+                    <div class="client-info">
+                        <img src="assets/pexels-moonselenic-3767442.webp" alt="Client" class="client-img">
+                        <div class="client-details">
+                            <h4>Sarah Jenkins</h4>
+                            <span>Interior Architect</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card-v2 animate-on-scroll">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="testimonial-text">"The white-glove installation was seamless. I didn't have to worry about
+                        a thing, and the result is absolutely breathtaking."</p>
+                    <div class="client-info">
+                        <img src="assets/pexels-rachel-claire-5865155.webp" alt="Client" class="client-img">
+                        <div class="client-details">
+                            <h4>David Chen</h4>
+                            <span>Tech Executive</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card-v2 animate-on-scroll">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="testimonial-text">"Professional, creative, and timely. Their AI planner helped us
+                        visualize everything before spending a single rupee."</p>
+                    <div class="client-info">
+                        <img src="assets/pexels-charlotte-may-5825694.webp" alt="Client" class="client-img">
+                        <div class="client-details">
+                            <h4>Priya Sharma</h4>
+                            <span>Homeowner</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-v2 dark-section">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="subheading">COMMON QUESTIONS</span>
+                <h2 class="serif white main-heading">Expert Solutions</h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item animate-on-scroll">
+                    <div class="faq-question">
+                        How long does a custom furniture project take?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Typically, custom pieces take 4-8 weeks from design approval to delivery. This ensures
+                        meticulous craftsmanship and quality control at every stage.
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <div class="faq-question">
+                        Do you provide international shipping?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, we ship globally! For our Estate plan members, we handle all logistics, customs, and
+                        white-glove delivery to your doorstep anywhere in the world.
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <div class="faq-question">
+                        Can I customize the dimensions of any piece?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Absolutely. Under our Residency and Estate plans, we offer full dimensional customization to
+                        ensure your furniture fits perfectly within your architectural constraints.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Inquiry Section -->
+    <section class="inquiry-v2 dark-section">
+        <div class="container">
+            <div class="inquiry-split">
+                <div class="inquiry-text animate-on-scroll">
+                    <span class="subheading orange">GET IN TOUCH</span>
+                    <h2 class="serif white">Start Your <br>Project Today</h2>
+                    <p class="hero-subtext" style="margin-left: 0;">Ready to elevate your space? Fill out the form and
+                        our design consultants will reach out within 24 hours.</p>
+                    <div class="contact-info-list">
+                        <div class="info-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <h4 class="white">Call Us</h4>
+                                <p>+91 98765 43210</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <h4 class="white">Email Us</h4>
+                                <p>design@stackly.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="inquiry-form-box animate-on-scroll">
+                    <form id="project-form" onsubmit="window.location='index404.html'; return false;">
+                        <div class="form-group-flex">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                            <input type="email" class="form-control" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" class="form-control" placeholder="Mobile Number" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" placeholder="Tell us about your space..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn-pill-orange" style="width: 100%;">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1: Brand & Desc -->
+                <div class="footer-col col-brand">
+                    <h2 class="footer-logo serif"><a href="index.html"><img src="assets/logo.webp" alt="Stackly"
+                                style="height: 50px; width: auto;"></a></h2>
+                    <p class="footer-desc">Elevating your living spaces with premium furniture and timeless design. Our
+                        mission is to bring comfort and luxury into every home with innovative solutions.</p>
+                    <div class="footer-socials">
+                        <a href="index404.html"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="index404.html"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="index404.html"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="index404.html"><i class="fa-brands fa-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Useful Links -->
+                <div class="footer-col">
+                    <h4 class="footer-title">Useful Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">HOME</a></li>
+                        <li><a href="service.html">service</a></li>
+                        <li><a href="aboutus.html">aboutus</a></li>
+                        <li><a href="Blog.html">blog</a></li>
+                        <li><a href="Contactus.html">contactus</a></li>
+                        <li><a href="Login.html">login</a></li>
+                        <li><a href="dashboard.html">dashboard</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Support -->
+                <div class="footer-col">
+                    <h4 class="footer-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="index404.html">Your Account</a></li>
+                        <li><a href="index404.html">Press Release</a></li>
+                        <li><a href="index404.html">Store Locator</a></li>
+                        <li><a href="index404.html">Help Center</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Newsletter -->
+                <div class="footer-col col-newsletter">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="newsletter-text">Subscribe to get the latest updates and offers.</p>
+                    <form class="footer-newsletter"
+                        onsubmit="if(this.querySelector('input[type=email]').value){window.location='index404.html';return false;}">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+
+                <!-- Col 5: Insta Grid -->
+                <div class="footer-col insta-grid-col">
+                    <h4 class="footer-title">Follow @Stackly</h4>
+                    <div class="footer-insta-grid">
+                        <div class="footer-insta-item"><img src="assets/pexels-aju-bee-325140257-28287252.webp"
+                                alt="Insta Post"></div>
+                        <div class="footer-insta-item"><img src="assets/pexels-blankspace-2647714.webp"
+                                alt="Insta Post"></div>
+                        <div class="footer-insta-item"><img src="assets/pexels-hngstrm-3556225.webp" alt="Insta Post">
+                        </div>
+                        <div class="footer-insta-item"><img src="assets/pexels-maksgelatin-4352247.webp"
+                                alt="Insta Post"></div>
+                        <div class="footer-insta-item"><img src="assets/pexels-pixelpainter-11673010.webp"
+                                alt="Insta Post"></div>
+                        <div class="footer-insta-item"><img src="assets/pexels-rachel-claire-5865155.webp"
+                                alt="Insta Post"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Stackly Furniture. All Rights Reserved.</p>
+                    <div class="footer-bottom-links">
+                        <a href="index404.html">Privacy Policy</a>
+                        <a href="index404.html">Terms of Service</a>
+                        <a href="index404.html">Cookies Settings</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP & Animations Script -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Hero Animations
+        gsap.to(".hero-bg-zoom", {
+            scale: 1.2,
+            duration: 20,
+            repeat: -1,
+            yoyo: true,
+            ease: "none"
+        });
+
+        gsap.from(".hero-text-animate > *", {
+            y: 50,
+            opacity: 0,
+            duration: 1,
+            stagger: 0.2,
+            ease: "power3.out"
+        });
+
+        // Scroll Reveal Animations
+        const animateOnScroll = document.querySelectorAll('.animate-on-scroll');
+        animateOnScroll.forEach((el, i) => {
+            gsap.from(el, {
+                scrollTrigger: {
+                    trigger: el,
+                    start: "top 85%",
+                },
+                y: 60,
+                opacity: 0,
+                duration: 1,
+                delay: i % 3 * 0.1,
+                ease: "power2.out"
+            });
+        });
+
+        // FAQ Logic
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                faqItems.forEach(f => f.classList.remove('active'));
+                if (!isActive) item.classList.add('active');
+            });
+        });
+
+        // Stat Counter Logic
+        const stats = document.querySelectorAll('.stat-number');
+        const countUp = (el) => {
+            const target = +el.getAttribute('data-target');
+            const count = +el.innerText;
+            const speed = target / 100;
+
+            if (count < target) {
+                el.innerText = Math.ceil(count + speed);
+                setTimeout(() => countUp(el), 30);
+            } else {
+                el.innerText = target + "+";
+            }
+        };
+
+        const obsOptions = { threshold: 0.5 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    countUp(entry.target);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, obsOptions);
+
+        stats.forEach(s => observer.observe(s));
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>
